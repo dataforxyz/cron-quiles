@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:11:47.357329+00:00",
+  "generated_at": "2026-12-02T02:25:43.535078+00:00",
   "total_events": 159,
   "city": "Online",
   "communities": [
@@ -27,17 +27,6 @@
           "platform": "luma",
           "url": "https://luma.com/nc2fac44",
           "label": "Luma"
-        }
-      ]
-    },
-    {
-      "name": "Data, Cloud and AI in Mexico City",
-      "description": "IBM sponsored Meetup group geared towards developers, data scientists, data engineers, and ALL Big Data, Cloud and AI enthusiasts.",
-      "links": [
-        {
-          "platform": "meetup",
-          "url": "https://www.meetup.com/big-data-developers-in-mexico-city",
-          "label": "Meetup"
         }
       ]
     },
@@ -118,6 +107,11 @@
       ]
     },
     {
+      "name": "Claude Community",
+      "description": "Eventos de la comunidad de Claude AI.",
+      "links": []
+    },
+    {
       "name": "Frutero Club",
       "description": "Comunidad y plataforma enfocada en formar, conectar y activar talento tecnológico en América Latina. Eventos de builders, Web3 y desarrollo.",
       "links": []
@@ -134,12 +128,12 @@
       ]
     },
     {
-      "name": "GDG Cloud Mexico City",
-      "description": "Google Developer Group CloudMX. Eventos sobre tecnologías de Google Cloud y desarrollo en la nube.",
+      "name": "GDG CDMX",
+      "description": "Google Developer Group CDMX. Eventos sobre tecnologías de Google y desarrollo en general.",
       "links": [
         {
           "platform": "website",
-          "url": "https://gdg.community.dev/gdg-cloud-mexico-city/",
+          "url": "https://gdg.community.dev/gdg-cdmx/",
           "label": "Sitio web"
         }
       ]
@@ -3841,38 +3835,6 @@
       "hash_key": "vibe a thon exprs con ibm bob_2026-11-28T16:00:00+00:00"
     },
     {
-      "title": "Data, Cloud and AI in Mexico City|Bob TV Episode 4: Why generic AI fails at mainframe scale - and what works|Online",
-      "description": "Data, Cloud and AI in Mexico City\nJoin us for the fourth episode of Bob TV, the monthly digital event series hosted by Max Jesch, IBM Bob’s outbound product manager. Each month, Max sits down with a technical guest to explore real examples of your trusted AI assistant in action—showing how Bob accelerates enterprise software development across the entire lifecycle.\nFeaturing Special Guest: Ethan Mendel, Development Lead, IBM Z premium package for Bob\nEthan will discuss why mainframe modernization is hard — and why AI alone is not enough.\n\n* The real scope of the challenge: 10-year modernization timelines, skill shortages, and technical debt that runs so deep some clients haven't touched certain programs in decades\n* Why generic AI falls short: LLMs achieve only \\~30% accuracy on non-trivial impact analysis questions for large mainframe applications — hallucination gets worse as scale increases\n* The Premium Package for Z approach: static code analytics + metadata-enriched model intelligence as the foundation, not a replacement for AI but a way to make AI reliable at enterprise scale\n\nBob TV is your monthly window into Bob capabilities:\n\n* AI assisted development workflows\n* Enterprise modernization patterns\n* Agent based software engineering\n\n**Host:**\n**![](https://cache.webcasts.com/content/ibmx001/1771850/content/8605de84345dc42143086f23cfcb2d55984805ea/common/Screenshot20260803at1.28.53PM.png)Maximilian Jesch**, Outbound Product Manager, IBM Bob\n\n![](https://cache.webcasts.com/content/ibmx001/1781965/content/757422b7d448e30f3b8159a77a44b5cfcd8c0f05/common/EthanMendel1.png)**Ethan Mendel**, Development Lead, IBM Z premium package for IBM Bob",
-      "url": "https://www.meetup.com/big-data-developers-in-mexico-city/events/317470651/",
-      "sources": [
-        {
-          "platform": "meetup",
-          "url": "https://www.meetup.com/big-data-developers-in-mexico-city/events/317470651/",
-          "label": "Ver en Meetup"
-        }
-      ],
-      "location": "Online event,",
-      "online": true,
-      "organizer": "Data, Cloud and AI in Mexico City",
-      "dtstart": "2026-12-01T10:00:00-06:00",
-      "dtend": "2026-12-01T11:00:00-06:00",
-      "tags": [
-        "ai",
-        "cloud",
-        "data",
-        "web"
-      ],
-      "source": "https://www.meetup.com/big-data-developers-in-mexico-city/events/ical",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "",
-      "hash_key": "bob tv episode 4 why generic ai fails at_2026-12-01T16:00:00+00:00"
-    },
-    {
       "title": "Rust-AICollective|Practical AI at Work: Stay on brand with AI Images|Online",
       "description": "Get up-to-date information at: https://luma.com/l7lm0xx0\n\nHosted by Bill Raymond & 3 others",
       "url": "https://luma.com/l7lm0xx0",
@@ -3903,7 +3865,7 @@
     },
     {
       "title": "Rust-AICollective|Building a Startup 101 (w/ The AI Collective)|Online",
-      "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective, Harmony Abayomi & Pablo Naicker",
+      "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective & 3 others",
       "url": "https://luma.com/aic-la-12-3",
       "sources": [
         {
@@ -4127,10 +4089,9 @@
         "Google Cloud",
         "Google Workspace",
         "Web",
-        "Workshop / hands-on session",
-        "cloud"
+        "Workshop / hands-on session"
       ],
-      "source": "https://gdg.community.dev/gdg-cloud-mexico-city/",
+      "source": "https://gdg.community.dev/gdg-cdmx/",
       "country": "México",
       "country_code": "MX",
       "state": "",
@@ -4201,6 +4162,35 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-w5kL9z7mEreKiYc",
       "hash_key": "from ai hype to actual impact w the ai c_2026-12-10T18:00:00+00:00"
+    },
+    {
+      "title": "Claude Community|Durham  -  Claude Community x Tavily Build Day|Online",
+      "description": "Get up-to-date information at: https://luma.com/claude-3xkc\n\nHosted by Jack Z",
+      "url": "https://luma.com/claude-3xkc",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/claude-3xkc",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-PoGgIrEnDej8h5F",
+      "online": true,
+      "organizer": "Claude Community",
+      "dtstart": "2026-12-12T17:00:00+00:00",
+      "dtend": "2026-12-12T23:00:00+00:00",
+      "tags": [
+        "frontend"
+      ],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-PoGgIrEnDej8h5F",
+      "hash_key": "durham claude community x tavily build d_2026-12-12T16:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)|Online",

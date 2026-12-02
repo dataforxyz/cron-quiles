@@ -352,6 +352,35 @@
     "hash_key": "ai roundtable 30 what actually worked th_2026-12-14T18:00:00+00:00"
   },
   {
+    "title": "Claude Community|Durham  -  Claude Community x Tavily Build Day|Online",
+    "description": "Get up-to-date information at: https://luma.com/claude-3xkc\n\nHosted by Jack Z",
+    "url": "https://luma.com/claude-3xkc",
+    "sources": [
+      {
+        "platform": "luma",
+        "url": "https://luma.com/claude-3xkc",
+        "label": "Ver en Luma"
+      }
+    ],
+    "location": "https://luma.com/event/evt-PoGgIrEnDej8h5F",
+    "online": true,
+    "organizer": "Claude Community",
+    "dtstart": "2026-12-12T17:00:00+00:00",
+    "dtend": "2026-12-12T23:00:00+00:00",
+    "tags": [
+      "frontend"
+    ],
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
+    "country": "",
+    "country_code": "",
+    "state": "",
+    "state_code": "",
+    "city": "",
+    "city_code": "",
+    "address": "https://luma.com/event/evt-PoGgIrEnDej8h5F",
+    "hash_key": "durham claude community x tavily build d_2026-12-12T16:00:00+00:00"
+  },
+  {
     "title": "Claude Community|Mexico City  -  Supabase x Claude Community Build Day|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/claude-supabase-mx\n\nAddress:\nUtel Hub\nCiudad de México, Mexico\n\nHosted by Cesar Méndez",
     "url": "https://luma.com/claude-supabase-mx",
@@ -411,7 +440,7 @@
     "state_code": "MX-CAM",
     "city": "San Francisco de Campeche",
     "city_code": "sanfranciscodecampeche",
-    "address": "Avenida Resurgimiento, MONTECRISTO, San Francisco de Campeche, Municipio de Campeche, Campeche, 24044, México",
+    "address": "Avenida Resurgimiento, RESURGIMIENTO, San Francisco de Campeche, Municipio de Campeche, Campeche, 24030, México",
     "hash_key": "de una api de msica a un agente con adk _2026-12-11T00:00:00+00:00"
   },
   {
@@ -502,10 +531,9 @@
       "Google Cloud",
       "Google Workspace",
       "Web",
-      "Workshop / hands-on session",
-      "cloud"
+      "Workshop / hands-on session"
     ],
-    "source": "https://gdg.community.dev/gdg-cloud-mexico-city/",
+    "source": "https://gdg.community.dev/gdg-cdmx/",
     "country": "México",
     "country_code": "MX",
     "state": "",
@@ -727,6 +755,35 @@
     "hash_key": "un tethered from laptop coding to cloud _2026-12-05T00:00:00+00:00"
   },
   {
+    "title": "Claude Community|Mexico City  -  Claude Workshop|México|Ciudad de México",
+    "description": "Get up-to-date information at: https://luma.com/claude-7z3y\n\nAddress:\nFES Acatlán, Mexico City, Mexico\n\nHosted by Jésica Tapia",
+    "url": "https://luma.com/claude-7z3y",
+    "sources": [
+      {
+        "platform": "luma",
+        "url": "https://luma.com/claude-7z3y",
+        "label": "Ver en Luma"
+      }
+    ],
+    "location": "FES Acatlán, Mexico City, Mexico",
+    "online": false,
+    "organizer": "Claude Community",
+    "dtstart": "2026-12-04T17:00:00+00:00",
+    "dtend": "2026-12-04T19:00:00+00:00",
+    "tags": [
+      "backend"
+    ],
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
+    "country": "México",
+    "country_code": "MX",
+    "state": "Ciudad de México",
+    "state_code": "MX-CMX",
+    "city": "",
+    "city_code": "cdmx",
+    "address": "Ciudad de México, México",
+    "hash_key": "mexico city claude workshop_2026-12-04T16:00:00+00:00"
+  },
+  {
     "title": "Rust-AICollective|Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)|Online",
     "description": "Get up-to-date information at: https://luma.com/aic-sw-ai-ready-2\n\nHosted by The AI Collective, Neelima Misra & Data & AI Stockholm",
     "url": "https://luma.com/aic-sw-ai-ready-2",
@@ -787,7 +844,7 @@
   },
   {
     "title": "Rust-AICollective|Building a Startup 101 (w/ The AI Collective)|Online",
-    "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective, Harmony Abayomi & Pablo Naicker",
+    "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective & 3 others",
     "url": "https://luma.com/aic-la-12-3",
     "sources": [
       {
@@ -924,38 +981,6 @@
     "city_code": "zapopan",
     "address": "Bitspot BTM Andares, 4965, Boulevard Puerta de Hierro, Puerta de Hierro, Zapopan, Región Centro, Jalisco, 45116, México",
     "hash_key": "devfest 2026 health_2026-12-02T14:00:00+00:00"
-  },
-  {
-    "title": "Data, Cloud and AI in Mexico City|Bob TV Episode 4: Why generic AI fails at mainframe scale - and what works|Online",
-    "description": "Data, Cloud and AI in Mexico City\nJoin us for the fourth episode of Bob TV, the monthly digital event series hosted by Max Jesch, IBM Bob’s outbound product manager. Each month, Max sits down with a technical guest to explore real examples of your trusted AI assistant in action—showing how Bob accelerates enterprise software development across the entire lifecycle.\nFeaturing Special Guest: Ethan Mendel, Development Lead, IBM Z premium package for Bob\nEthan will discuss why mainframe modernization is hard — and why AI alone is not enough.\n\n* The real scope of the challenge: 10-year modernization timelines, skill shortages, and technical debt that runs so deep some clients haven't touched certain programs in decades\n* Why generic AI falls short: LLMs achieve only \\~30% accuracy on non-trivial impact analysis questions for large mainframe applications — hallucination gets worse as scale increases\n* The Premium Package for Z approach: static code analytics + metadata-enriched model intelligence as the foundation, not a replacement for AI but a way to make AI reliable at enterprise scale\n\nBob TV is your monthly window into Bob capabilities:\n\n* AI assisted development workflows\n* Enterprise modernization patterns\n* Agent based software engineering\n\n**Host:**\n**![](https://cache.webcasts.com/content/ibmx001/1771850/content/8605de84345dc42143086f23cfcb2d55984805ea/common/Screenshot20260803at1.28.53PM.png)Maximilian Jesch**, Outbound Product Manager, IBM Bob\n\n![](https://cache.webcasts.com/content/ibmx001/1781965/content/757422b7d448e30f3b8159a77a44b5cfcd8c0f05/common/EthanMendel1.png)**Ethan Mendel**, Development Lead, IBM Z premium package for IBM Bob",
-    "url": "https://www.meetup.com/big-data-developers-in-mexico-city/events/317470651/",
-    "sources": [
-      {
-        "platform": "meetup",
-        "url": "https://www.meetup.com/big-data-developers-in-mexico-city/events/317470651/",
-        "label": "Ver en Meetup"
-      }
-    ],
-    "location": "Online event,",
-    "online": true,
-    "organizer": "Data, Cloud and AI in Mexico City",
-    "dtstart": "2026-12-01T10:00:00-06:00",
-    "dtend": "2026-12-01T11:00:00-06:00",
-    "tags": [
-      "ai",
-      "cloud",
-      "data",
-      "web"
-    ],
-    "source": "https://www.meetup.com/big-data-developers-in-mexico-city/events/ical",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "",
-    "hash_key": "bob tv episode 4 why generic ai fails at_2026-12-01T16:00:00+00:00"
   },
   {
     "title": "Sudo FCiencias|Vibe-a-thon exprés con IBM Bob|Online",
@@ -2920,9 +2945,9 @@
     "country_code": "MX",
     "state": "Colima",
     "state_code": "MX-COL",
-    "city": "Colima",
-    "city_code": "colima",
-    "address": "Centro, Colima, Municipio de Colima, Colima, 28000, México",
+    "city": "Coquimatlán",
+    "city_code": "coquimatlan",
+    "address": "Centro, Coquimatlán, Colima, 28400, México",
     "hash_key": "colima claude code for everyone_2026-04-10T00:00:00+00:00"
   },
   {
@@ -3437,7 +3462,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Universidad Nacional Autónoma de México, Circuito Zona Deportiva, Ciudad de México, Coyoacán, Ciudad Universitaria, Ciudad de México, 04360, México",
+    "address": "Universidad Nacional Autónoma de México, Circuito Zona Deportiva, Jardines del Pedregal, Ciudad de México, Coyoacán, Ciudad Universitaria, Ciudad de México, 04360, México",
     "hash_key": "pytonotion serpientes nubes y guas de es_2026-03-06T22:00:00+00:00"
   },
   {
@@ -8102,7 +8127,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Roma, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
+    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
     "hash_key": "shefi x mobil3 she leads finance_2025-08-21T16:00:00+00:00"
   },
   {
@@ -10542,7 +10567,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Roma, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
+    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
     "hash_key": "the future of automotive aftermarket ind_2024-10-25T22:00:00+00:00"
   },
   {
@@ -11319,7 +11344,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Roma, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
+    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
     "hash_key": "crossing the chasm unlocking proptech op_2024-10-24T22:00:00+00:00"
   },
   {
@@ -15569,7 +15594,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Roma, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
+    "address": "Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06500, México",
     "hash_key": "pre registro mobil3 hackathon_no_date"
   },
   {
