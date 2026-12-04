@@ -191,6 +191,35 @@
     "hash_key": "guadalajara claude community x improving_2027-01-30T16:00:00+00:00"
   },
   {
+    "title": "Rust-AICollective|AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)|Online",
+    "description": "Get up-to-date information at: https://luma.com/Barcelona_Community_27\n\nHosted by The AI Collective & 4 others",
+    "url": "https://luma.com/Barcelona_Community_27",
+    "sources": [
+      {
+        "platform": "luma",
+        "url": "https://luma.com/Barcelona_Community_27",
+        "label": "Ver en Luma"
+      }
+    ],
+    "location": "https://luma.com/event/evt-GMPJKjpY1TpmEiz",
+    "online": true,
+    "organizer": "Rust-AICollective",
+    "dtstart": "2027-01-27T18:00:00+00:00",
+    "dtend": "2027-01-27T19:30:00+00:00",
+    "tags": [
+      "ai"
+    ],
+    "source": "https://luma.com/rust-ios-ai",
+    "country": "",
+    "country_code": "",
+    "state": "",
+    "state_code": "",
+    "city": "",
+    "city_code": "",
+    "address": "https://luma.com/event/evt-GMPJKjpY1TpmEiz",
+    "hash_key": "ai barcelona community virtual gathering_2027-01-27T18:00:00+00:00"
+  },
+  {
     "title": "México City AI, Machine Learning and Computer Vision Meetup|Jan 21 - AI, ML and Computer Vision Meetup|Online",
     "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision.\n\n**Date, Time and Location**\n\nJan 21, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/ai-ml-and-computer-vision-meetup-january-21-2027)**\n\n**Verifier-Gated Generative Tutoring: When the LLM Writes Lessons but Never Decides Mastery**\n\nAdaptive tutors increasingly let LLMs both generate content and decide mastery — a risky coupling. dino.study separates those roles: models draft interactive lessons under verifier gates, while deterministic Python BKT + FSRS tracks mastery and review timing. I'll show the production architecture (Expo app + Bun API + Postgres prerequisite graphs), cost (\\~$0.04/lesson), and an honest LLM-simulated N=30/arm dry-run that is not a human peer-reviewed study.\n\nThe talk is code-forward with a live demo. Aimed at ML/CV practitioners curious about evaluation, mastery modeling, and shipping educational AI.\n\n*About the Speaker*\n\n[Animesh Alang](https://www.linkedin.com/in/animesh-alang-232713132) is a UCSC Computer Engineering junior building dino.study. He founded SlugAI, serves as President of CruzHacks, and was Cloud Track winner at NVIDIA Hack-a-Claw.\n\n**Building CAD for Machine Intelligence: The Future of AI-Driven Engineering**\n\nWhat does it take to build AI systems that can reason about geometry, design mechanical parts, and automate engineering workflows? In this talk, we introduce Quartz, a CAD system built for machine intelligence, and explore how high-performance geometry execution, reinforcement learning, and massively parallel environments enable AI agents to learn engineering through design and iteration.\n\nWe demonstrate how AI can create and modify complex assemblies while preserving editable CAD histories, and share our vision for the future of AI-driven engineering.\n\n*About the Speaker*\n\n[Debao Huang](https://www.linkedin.com/in/debao-huang/) is currently a Research Scientist at Spectral Labs, where he develops AI-native CAD systems and foundation models for automating engineering design. He obtained his Ph.D. in Electrical and Computer Engineering from The Ohio State University.\n\n**Does 70% Mean 70%? Building an Honest Tennis Win-Probability Engine**\n\nWhen a model says a tennis player has a 70% chance to win, does that player win 70% of the time? I built Tiebreak, a win-probability engine trained on about 900,000 ATP matches that layers surface-adjusted Elo, a point-by-point Markov chain and gradient boosting, updating live as a match unfolds.\n\nEarly versions looked better than they were because the same match leaked into both training and test data, and I show exactly how I caught it with a chronological, match-level split. Reliability diagrams then show where the model is calibrated and where it is overconfident.\n\nAttendees leave with a practical checklist for building and honestly evaluating any ML model that outputs probabilities.\n\n*About the Speaker*\n\n[Krrish Ghindani](https://www.linkedin.com/in/krrishghindani/) is a Data Science junior at the University of San Francisco on a full merit scholarship and leads USF's Data Science team at national competitions (1st place).\n\n**Can an Open-Weight Model Power a Physical AI Agent? Serving Gemma 4 on Google TPUs with Voxel51**\n\nIn this session, we'll deploy Google's Gemma 4 on Cloud TPUs using vLLM-TorchTPU and connect it to the Voxel51 Agent. Through a live demo and inference benchmarks, we'll explore how open-weight models can support Physical AI workflows, examining latency, throughput, and the infrastructure tradeoffs behind building reliable AI agents.\n\n*About the Speaker*\n\n[Adonai Vera](https://www.linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel at Voxel51 with over 7 years of experience building computer vision and machine learning models using TensorFlow, Docker, and OpenCV.",
     "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317517597/",
@@ -711,7 +740,7 @@
     "state_code": "",
     "city": "Veracruz",
     "city_code": "veracruz",
-    "address": "Avenida Ignacio Zaragoza, Poligono, Veracruz, Municipio de Veracruz, Veracruz, 91701, México",
+    "address": "Puente Morelos, Puerto de Veracruz, Veracruz, Municipio de Veracruz, Veracruz, 91701, México",
     "hash_key": "devfest 2026 heroica veracruz_2026-12-05T14:00:00+00:00"
   },
   {
@@ -784,6 +813,41 @@
     "hash_key": "mexico city claude workshop_2026-12-04T16:00:00+00:00"
   },
   {
+    "title": "GDG Villahermosa|Impulsa con IA TecNM Campus Macuspana|México|Tabasco",
+    "description": "Únete al taller sobre Inteligencia Artificial en el TecNM Campus Macuspana para aprender fundamentos y aplicaciones reales de IA. Ideal para quienes quieren fortalecer sus conocimientos y explorar la tecnología con herramientas prácticas. No te lo pierdas, regístrate y sé parte de esta experiencia innovadora.",
+    "url": "https://gdg.community.dev/events/details/google-gdg-villahermosa-presents-impulsa-con-ia-tecnm-campus-macuspana-1/",
+    "sources": [
+      {
+        "platform": "website",
+        "url": "https://gdg.community.dev/events/details/google-gdg-villahermosa-presents-impulsa-con-ia-tecnm-campus-macuspana-1/",
+        "label": "Ver sitio web"
+      },
+      {
+        "platform": "website",
+        "url": "https://gdg.community.dev/events/details/google-gdg-villahermosa-presents-impulsa-con-ia-tecnm-campus-macuspana/",
+        "label": "Ver sitio web"
+      }
+    ],
+    "location": "Instituto Tecnológico Superior de Macuspana, s/n Lerdo de Tejada, Macuspana",
+    "online": false,
+    "organizer": "GDG Villahermosa",
+    "dtstart": "2026-12-04T10:00:00-06:00",
+    "dtend": "2026-12-04T12:00:00-06:00",
+    "tags": [
+      "Workshop / hands-on session",
+      "frontend"
+    ],
+    "source": "https://gdg.community.dev/gdg-villahermosa/",
+    "country": "México",
+    "country_code": "MX",
+    "state": "Tabasco",
+    "state_code": "MX-TAB",
+    "city": "Macuspana",
+    "city_code": "macuspana",
+    "address": "Lerdo de Tejada, Macuspana, Tabasco, 86706, México",
+    "hash_key": "impulsa con ia tecnm campus macuspana_2026-12-04T16:00:00+00:00"
+  },
+  {
     "title": "Rust-AICollective|Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)|Online",
     "description": "Get up-to-date information at: https://luma.com/aic-sw-ai-ready-2\n\nHosted by The AI Collective, Neelima Misra & Data & AI Stockholm",
     "url": "https://luma.com/aic-sw-ai-ready-2",
@@ -843,66 +907,6 @@
     "hash_key": "fiesta de fin de ao fintech mxico_2026-12-04T00:00:00+00:00"
   },
   {
-    "title": "Rust-AICollective|Building a Startup 101 (w/ The AI Collective)|Online",
-    "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective & 3 others",
-    "url": "https://luma.com/aic-la-12-3",
-    "sources": [
-      {
-        "platform": "luma",
-        "url": "https://luma.com/aic-la-12-3",
-        "label": "Ver en Luma"
-      }
-    ],
-    "location": "https://luma.com/event/evt-vq68NeVmLEQdg6R",
-    "online": true,
-    "organizer": "Rust-AICollective",
-    "dtstart": "2026-12-03T12:00:00+00:00",
-    "dtend": "2026-12-03T13:30:00+00:00",
-    "tags": [
-      "ai",
-      "frontend"
-    ],
-    "source": "https://luma.com/rust-ios-ai",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "https://luma.com/event/evt-vq68NeVmLEQdg6R",
-    "hash_key": "building a startup 101 w the ai collecti_2026-12-03T12:00:00+00:00"
-  },
-  {
-    "title": "Kong Mexico City|Demystifying Intelligent Model Routing: What Works…and What Doesn’t|Online",
-    "description": "Kong/MEXICO-CITY\nMulti-model architectures are becoming the default, and intelligent routing is often pitched as the layer that makes them simple and more cost effective. The reality is much more complicated.\nIn this session, Kong experts share where model routing is heading and which ideas don’t hold up in production. We’ll explore different routing philosophies and which philosophies work best for coding harness, chatbot, and other agentic use cases.\n**What you’ll learn:**\n\n* Why routing logic belongs in the infrastructure layer as you adopt more models and providers\n* Why most routing claims in the market are questionable at best\n* Where and when to use certain routing strategies to improve cost efficiency, quality, security, and resilience",
-    "url": "https://www.meetup.com/kong-mexico-city/events/317554135/",
-    "sources": [
-      {
-        "platform": "meetup",
-        "url": "https://www.meetup.com/kong-mexico-city/events/317554135/",
-        "label": "Ver en Meetup"
-      }
-    ],
-    "location": "Online event,",
-    "online": true,
-    "organizer": "Kong Mexico City",
-    "dtstart": "2026-12-03T10:00:00-06:00",
-    "dtend": "2026-12-03T11:00:00-06:00",
-    "tags": [
-      "ai",
-      "security"
-    ],
-    "source": "https://www.meetup.com/kong-mexico-city/events/ical",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "",
-    "hash_key": "demystifying intelligent model routing w_2026-12-03T16:00:00+00:00"
-  },
-  {
     "title": "Sudo FCiencias|Vibe-a-thon exprés con IBM Bob|Online",
     "description": "Get up-to-date information at: https://luma.com/cyk8v3wl\n\nHosted by Luis Daniel Paredes Zamudio & 3 others",
     "url": "https://luma.com/cyk8v3wl",
@@ -921,7 +925,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -987,7 +991,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Plaza México, Calle Maximino Ávila Camacho, Insurgentes San Borja, San Juan Malinaltongo, Ciudad de México, Benito Juárez, Ciudad de México, 03100, México",
+    "address": "Colonia Insurgentes Mixcoac, San Juan Malinaltongo, Ciudad de México, Benito Juárez, Ciudad de México, 03920, México",
     "hash_key": "from exceptions to signatures you can tr_2026-11-26T00:00:00+00:00"
   },
   {
@@ -1182,7 +1186,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1211,7 +1215,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1707,7 +1711,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1718,7 +1722,7 @@
     "hash_key": "de imgen a texto introduccin a paddleocr_2026-08-01T18:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI: Andres Matte, Kapso.ai|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI: Andres Matte, Kapso.ai|Online",
     "description": "Get up-to-date information at: https://luma.com/6liqe957\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/6liqe957",
     "sources": [
@@ -1730,14 +1734,13 @@
     ],
     "location": "https://luma.com/event/evt-OfU4EZmg85DhiSI",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-07-23T23:30:00+00:00",
     "dtend": "2026-07-24T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1833,7 +1836,7 @@
     "hash_key": "vibe coding caf_2026-07-10T22:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI: Juan Martínez|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI: Juan Martínez|Online",
     "description": "Get up-to-date information at: https://luma.com/3iyi3bsr\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/3iyi3bsr",
     "sources": [
@@ -1845,14 +1848,13 @@
     ],
     "location": "https://luma.com/event/evt-MVGGctuBiHzWfUZ",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-07-09T23:30:00+00:00",
     "dtend": "2026-07-10T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1919,7 +1921,7 @@
     "hash_key": "ai coffee_2026-07-04T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI #7: WhatsApp Voicebots|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI #7: WhatsApp Voicebots|Online",
     "description": "Get up-to-date information at: https://luma.com/vhwcyvjr\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/vhwcyvjr",
     "sources": [
@@ -1931,14 +1933,13 @@
     ],
     "location": "https://luma.com/event/evt-PwXKYGUxITnF5Ku",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-06-24T23:00:00+00:00",
     "dtend": "2026-06-25T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -2410,7 +2411,7 @@
     "hash_key": "agreguemos mxico a legalize_2026-04-25T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|Zero to Agent: Mexico City|México|Ciudad de México",
+    "title": "v0 Prompt to Production Mexico City|Zero to Agent: Mexico City|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/wp947zvj\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero & 3 others",
     "url": "https://luma.com/wp947zvj",
     "sources": [
@@ -2422,14 +2423,13 @@
     ],
     "location": "Polanco, Ciudad de México, México",
     "online": false,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-04-25T15:00:00+00:00",
     "dtend": "2026-04-25T19:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -2488,7 +2488,7 @@
     "dtstart": "2026-04-24T15:00:00+00:00",
     "dtend": "2026-04-24T21:00:00+00:00",
     "tags": [],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -2674,7 +2674,7 @@
     "hash_key": "hermosillo claude code for everyone_2026-04-17T00:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI #6: Scaling to 1M users|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI #6: Scaling to 1M users|Online",
     "description": "Get up-to-date information at: https://luma.com/11fz6ef5\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/11fz6ef5",
     "sources": [
@@ -2686,14 +2686,13 @@
     ],
     "location": "https://luma.com/event/evt-SBK5c7p9LXcCYFE",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-04-16T23:00:00+00:00",
     "dtend": "2026-04-17T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -2903,7 +2902,7 @@
     "hash_key": "casa frutero coworking frutal 14_2026-04-08T22:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI #5: Image Manipulation|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI #5: Image Manipulation|Online",
     "description": "Get up-to-date information at: https://luma.com/wsj293yt\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/wsj293yt",
     "sources": [
@@ -2915,14 +2914,13 @@
     ],
     "location": "https://luma.com/event/evt-3QmmiVDsImuKFFB",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-04-01T23:00:00+00:00",
     "dtend": "2026-04-02T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -3381,18 +3379,18 @@
       "cloud",
       "python"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Universidad Nacional Autónoma de México, Avenida Pedro Henríquez Ureña, Fraccionamiento Copilco Universidad, Copilco, Ciudad de México, Coyoacán, Ciudad Universitaria, Ciudad de México, 04360, México",
+    "address": "Universidad Nacional Autónoma de México, Circuito Zona Deportiva, Ciudad de México, Coyoacán, Ciudad Universitaria, Ciudad de México, 04360, México",
     "hash_key": "pytonotion serpientes nubes y guas de es_2026-03-06T22:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI #4: OpenClaw|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI #4: OpenClaw|Online",
     "description": "Get up-to-date information at: https://luma.com/5ivardas\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/5ivardas",
     "sources": [
@@ -3404,14 +3402,13 @@
     ],
     "location": "https://luma.com/event/evt-utuQiZ6tlVbHWXw",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-03-06T00:00:00+00:00",
     "dtend": "2026-03-06T01:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -3765,33 +3762,6 @@
     "hash_key": "drinks not decks fintech mexico week_2026-02-26T00:00:00+00:00"
   },
   {
-    "title": "Talavera Valley|🔥🚀 Kick Off Talavera Valley Hub  -  EL evento que enciende el ecosistema ✨|México|Puebla",
-    "description": "Get up-to-date information at: https://luma.com/r706j72y\n\nAddress:\nWorkósfera Coworking @ Cerro de La Paz, Puebla\nHeroica Puebla de Zaragoza, Puebla\nMexico\n\nHosted by Talavera Valley",
-    "url": "https://luma.com/r706j72y",
-    "sources": [
-      {
-        "platform": "luma",
-        "url": "https://luma.com/r706j72y",
-        "label": "Ver en Luma"
-      }
-    ],
-    "location": "Workósfera Coworking @ Cerro de La Paz, Puebla, Cholula 35, La Paz, 72160 Heroica Puebla de Zaragoza, Pue., Mexico",
-    "online": false,
-    "organizer": "Talavera Valley",
-    "dtstart": "2026-02-26T00:00:00+00:00",
-    "dtend": "2026-02-26T02:00:00+00:00",
-    "tags": [],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-KqGqtx1zbUKDXTy",
-    "country": "México",
-    "country_code": "MX",
-    "state": "Puebla",
-    "state_code": "MX-PUE",
-    "city": "",
-    "city_code": "",
-    "address": "Puebla, México",
-    "hash_key": "kick off talavera valley hub el evento q_2026-02-26T00:00:00+00:00"
-  },
-  {
     "title": "FinTech México|Master VC Bake Off by Lazo, Skala & Volcano Summit|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/cf4jtehz\n\nAddress:\nCheck event page for more details.\n\nHosted by FinTech México & 3 others",
     "url": "https://luma.com/cf4jtehz",
@@ -3873,7 +3843,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Avenida Paseo de la Reforma, Juárez, Condesa, Ciudad de México, Cuauhtémoc, Ciudad de México, 06600, México",
+    "address": "Avenida Paseo de la Reforma, Juárez, Roma, Ciudad de México, Cuauhtémoc, Ciudad de México, 06600, México",
     "hash_key": "vc fintech session by adn vc zeta gain s_2026-02-25T20:00:00+00:00"
   },
   {
@@ -4680,7 +4650,7 @@
     "hash_key": "coworking frutal work and chill 3_2026-02-20T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI #3: Midjourney|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI #3: Midjourney|Online",
     "description": "Get up-to-date information at: https://luma.com/d342anny\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/d342anny",
     "sources": [
@@ -4692,14 +4662,13 @@
     ],
     "location": "https://luma.com/event/evt-WUg9IsqZP5MKL4B",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-02-19T23:30:00+00:00",
     "dtend": "2026-02-20T00:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -4847,7 +4816,7 @@
     "hash_key": "coworking frutal work and chill 2_2026-02-13T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI – Vol 2|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI – Vol 2|Online",
     "description": "Get up-to-date information at: https://luma.com/lgd37763\n\nHosted by Javier Rivero & 3 others",
     "url": "https://luma.com/lgd37763",
     "sources": [
@@ -4859,14 +4828,13 @@
     ],
     "location": "https://luma.com/event/evt-rYB4HiifBPDm7LU",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-02-13T00:00:00+00:00",
     "dtend": "2026-02-13T00:30:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -4957,7 +4925,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -5136,7 +5104,7 @@
     "hash_key": "claude code meetup mexico city_2026-02-03T22:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|v0 Prompt to Production – Mexico City|México|Ciudad de México",
+    "title": "v0 Prompt to Production Mexico City|v0 Prompt to Production – Mexico City|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/fdg8riz2\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero & Ben Kim",
     "url": "https://luma.com/fdg8riz2",
     "sources": [
@@ -5148,14 +5116,13 @@
     ],
     "location": "Hipódromo, Ciudad de México, México",
     "online": false,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-01-31T15:00:00+00:00",
     "dtend": "2026-01-31T18:30:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -5251,7 +5218,7 @@
     "hash_key": "30 aos programando lecciones aprendidas _2026-01-29T00:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|Diseña usando AI|Online",
+    "title": "v0 Prompt to Production Mexico City|Diseña usando AI|Online",
     "description": "Get up-to-date information at: https://luma.com/5nq96pxw\n\nHosted by Javier Rivero",
     "url": "https://luma.com/5nq96pxw",
     "sources": [
@@ -5263,14 +5230,13 @@
     ],
     "location": "https://luma.com/event/evt-H4WPxCoPFcne2bC",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-01-28T23:00:00+00:00",
     "dtend": "2026-01-29T02:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -5308,7 +5274,7 @@
     "hash_key": "casa frutero coworking frutal 4_2026-01-28T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|Diseña usando AI|Online",
+    "title": "v0 Prompt to Production Mexico City|Diseña usando AI|Online",
     "description": "Get up-to-date information at: https://luma.com/ubxd600w\n\nHosted by Javier Rivero",
     "url": "https://luma.com/ubxd600w",
     "sources": [
@@ -5320,14 +5286,13 @@
     ],
     "location": "https://luma.com/event/evt-IWVh1A0cdphlpRP",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2026-01-27T23:00:00+00:00",
     "dtend": "2026-01-28T02:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -5895,7 +5860,7 @@
       "devops",
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -7520,7 +7485,7 @@
     "tags": [
       "frontend"
     ],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
@@ -7560,7 +7525,7 @@
     "hash_key": "coworking frutal 16_2025-10-08T16:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|How I Use AI – Vol 1|Online",
+    "title": "v0 Prompt to Production Mexico City|How I Use AI – Vol 1|Online",
     "description": "Get up-to-date information at: https://luma.com/pi3ebsn2\n\nHosted by Javier Rivero",
     "url": "https://luma.com/pi3ebsn2",
     "sources": [
@@ -7572,14 +7537,13 @@
     ],
     "location": "https://luma.com/event/evt-gCpfBqRDQhEOJf9",
     "online": true,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2025-10-07T22:00:00+00:00",
     "dtend": "2025-10-07T23:00:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "",
     "country_code": "",
     "state": "",
@@ -7773,7 +7737,7 @@
     "dtstart": "2025-09-19T22:00:00+00:00",
     "dtend": "2025-09-20T00:00:00+00:00",
     "tags": [],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -7896,7 +7860,7 @@
     "hash_key": "build with claude code_2025-09-12T00:00:00+00:00"
   },
   {
-    "title": "AI Builders MX|From Idea to MVP: Construye tu propia app usando AI|México|Ciudad de México",
+    "title": "v0 Prompt to Production Mexico City|From Idea to MVP: Construye tu propia app usando AI|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/r8rwqnn9\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero",
     "url": "https://luma.com/r8rwqnn9",
     "sources": [
@@ -7908,14 +7872,13 @@
     ],
     "location": "Ciudad de México, Mexico",
     "online": false,
-    "organizer": "AI Builders MX",
+    "organizer": "v0 Prompt to Production Mexico City",
     "dtstart": "2025-09-11T23:00:00+00:00",
     "dtend": "2025-09-12T02:30:00+00:00",
     "tags": [
-      "ai",
-      "frontend"
+      "ai"
     ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
+    "source": "https://luma.com/fdg8riz2",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -15548,7 +15511,7 @@
     "dtstart": null,
     "dtend": null,
     "tags": [],
-    "source": "https://luma.com/sudo_fciencias_2026",
+    "source": "https://luma.com/e17fbtoo",
     "country": "",
     "country_code": "",
     "state": "",
