@@ -1,36 +1,5 @@
 [
   {
-    "title": "México City AI, Machine Learning and Computer Vision Meetup|March 10 - Physical AI Meetup: Robotic Data Quality and Evaluation|Online",
-    "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robotic data quality and evaluation.\n\n**Date, Time and Location**\n\nMar 10, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robotic-data-quality-and-evaluation-march-10-2027)**\n\n**Evaluating Robots in the Real World**\n\nDeploying robots is still one of the biggest gaps in robotics. A few hand-counted trials in the lab don't tell you how a robot will behave in the real world. Kayoum will talk about why robot results are so hard to trust, what data is worth capturing so a failure can be traced to its cause, and how simulation and hardware testing can work together. Attendees will leave with a practical way to set up evaluation that reflects real operating conditions and catches problems early.\n\n*About the Speaker*\n\n[Kayoum Djedidi](https://www.linkedin.com/in/kayoum-djedidi/) is CEO and co-founder of OORB, a UC Berkeley SkyDeck startup building runfp, the reliability layer for robots in the field. A microelectronics and embedded systems engineer and PhD researcher in telecommunications at INRS Montréal\n\n**When AI Meets the Robot Arm: What 500+ Real-World Tests Reveal About Robotic Intelligence**\n\nAI models are getting remarkably good at understanding instructions, reasoning through tasks, and generating robotic actions. But how well do those capabilities translate into successful manipulation on physical robots? At Mecka AI we evaluated a range of AI-driven robotic systems across more than 500 physical robot runs on laboratory manipulation tasks, measuring not just whether systems can execute actions but whether they reliably complete the tasks they are given.\n\nThe results show a real gap between a model's ability to plan actions and a robot's ability to finish the job, from missed grasps and object-handling errors to agents that report success despite failing. This session covers how we designed the evaluations, measured task-level performance, and analyzed failure patterns, and what the findings mean for engineers choosing AI approaches for real automation.\n\n*About the Speaker*\n\n[Harshavardhan Reddy Gajarla](https://www.linkedin.com/in/harshavardhan-reddy18) is the VLA Engineering Lead at Mecka AI, a Sequoia-backed robotics data company, where he works across the robot-learning stack and first-authored the WetLabs Benchmark of frontier AI models on 500+ physical robot runs.\n\n**Faster Physical AI Development with CoreWeave**\n\nPhysical AI teams generate more data than they can ever label or review, and the hard part is knowing which data and which experiments actually move a robot forward. In this session, Anu Vatsa, Technical Leader for Robotics GTM at CoreWeave, shares what he has seen working with robotics and autonomous vehicle teams on their training and evaluation infrastructure. He will cover how teams track experiments and evaluations across huge multimodal datasets, how they run simulation and training at scale without stalling iteration, and where the common bottlenecks appear as programs grow from a single robot to a fleet. Attendees will come away with a practical picture of the infrastructure behind fast, reliable physical AI development and what is coming next to make it easier to go from data to deployed models.\n\n*About the Speaker*\n\n[Anu Vatsa](https://www.linkedin.com/in/anushrav-vatsa/) is Technical Leader for Robotics GTM at CoreWeave, where he helps teams build and scale physical AI. He joined CoreWeave through its acquisition of Weights & Biases, where he was an AI Solutions Engineer working with robotics and autonomous vehicle teams. Before that he led solutions engineering at Fiddler AI, focusing on explainable AI.\n\n**Robotic Data Quality and Evaluation with Voxel51**\n\n*About the Speaker*\n\n[Eric Hofesmann](https://www.linkedin.com/in/eric-hofesmann/) is a Customer Success Machine Learning Engineer at Voxel51.",
-    "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317554641/",
-    "sources": [
-      {
-        "platform": "meetup",
-        "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317554641/",
-        "label": "Ver en Meetup"
-      }
-    ],
-    "location": "Online event,",
-    "online": true,
-    "organizer": "México City AI, Machine Learning and Computer Vision Meetup",
-    "dtstart": "2027-03-10T11:00:00-06:00",
-    "dtend": "2027-03-10T13:00:00-06:00",
-    "tags": [
-      "ai",
-      "data",
-      "frontend"
-    ],
-    "source": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/ical",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "",
-    "hash_key": "march 10 physical ai meetup robotic data_2027-03-10T16:00:00+00:00"
-  },
-  {
     "title": "México City AI, Machine Learning and Computer Vision Meetup|Feb 25 - MCP, Agents and Skills Meetup|Online",
     "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin our virtual meetup to hear talks from experts on cutting-edge topics across MCP, agents and skills.\n\n**Date, Time and Location**\n\nFeb 25, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-february-25-2027)**\n\n**Your Agent Crashed After a Tool Call. Now What?**\n\nAgent demos rarely show what happens when the worker dies halfway through a tool workflow. I’ll demonstrate crash recovery with LangGraph and Pydantic AI using Azure Durable Task Scheduler. I’ll show persisted progress, retries, and a human approval step. I’ll distinguish workflow recovery from external effects: preventing duplicate effects requires idempotency enforced by the external API.\n\n*About the Speaker*\n\n[Tamir Dresher](https://www.linkedin.com/in/tamirdresher/) is a Principal Engineer on Microsoft's Azure Serverless team. Tamir built the official Azure Durable Task Scheduler integrations for LangGraph and Pydantic AI.\n\n**Before You Connect That MCP Server: What It Can Reach, What It Can Do**\n\nConnect an agent to an MCP server and that server gets access to your credentials and a standing invitation to act for you. Independent researcher Syed Anas Mohiuddin is credited on 16 GitHub security advisories for MCP servers, covering server-side request forgery, command injection, missing authentication, session hijack, and credential leaks.\n\nThis talk goes through the checks to run before you connect a server: what it can reach on the network, what it stores and logs, and which of its tools can change real systems. It then covers the check that has to sit at run time, between the agent and the action, so a poisoned tool description or a forged request meets a person before it reaches production.\n\nAttendees get a short list of questions to put to any MCP server they already run.\n\n*About the Speaker*\n\n[Michael Kantor](https://www.linkedin.com/in/kantorcodes) is President of HOL, a nonprofit consortium that builds open standards for AI agent infrastructure. HOL's product is HOL Guard, a firewall for any AI agent, which checks risky actions before they run. On 10 November 2026 he spoke online at [re]aligned, a CanSecWest extension, on testing runtime controls for agents: \"Did the Agent Guard Stop the Action, or Only the Words?\"\n\n**Flash Demo: Agents in Action with Voxel51**\n\nIn this flash demo, Adonai will show some of the agent workflows the Voxel51 team has been building, and how you can put agents to work on your own visual AI data with Voxel51. Expect a quick, hands-on look at what's possible today and how to try it yourself.\n\n*About the Speaker*\n\n[Adonai Vera](https://www.linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel at Voxel51 with over 7 years of experience building computer vision and machine learning models using TensorFlow, Docker, and OpenCV.\n\n**When the Agent Says \"Done\": What Physical Lab Tests Show About Trusting an Agent's Own Report**\n\nAI agents are trusted to act and then report back, but \"done\" is not the same as finished. At Mecka AI we co-authored the WetLabs Benchmark: three frontier models (GPT-6 Astra, Claude Fable 5.1 and Claude Opus 5.5) controlled robot arms through a control interface on nine science lab tasks, with 540 recorded attempts and human evaluators grading each one.\n\nAcross all three models, they declared 192 attempts complete, and human reviewers confirmed 103 of those as successful. This talk covers how the tests were set up, the patterns behind confident but incomplete completion claims, and why independent verification matters when an agent reports its own success.\n\nFindings apply to the tested tasks and setup, not to robots in general.\n\n*About the Speaker*\n\n[Harshavardhan Reddy Gajarla](https://www.linkedin.com/in/harshavardhan-reddy18) is VLA Engineering Lead at Mecka AI, where he works on robot learning for bimanual manipulation, including real-hardware evaluation.",
     "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317571137/",
@@ -361,6 +330,71 @@
     "hash_key": "jan 14 mcp agents and skills meetup_2027-01-14T16:00:00+00:00"
   },
   {
+    "title": "México City AI, Machine Learning and Computer Vision Meetup|Jan 13 - Physical AI Meetup: General Purpose Robots|Online",
+    "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, and what the field can learn from robots already doing one job well.\n\n**Date, Time and Location**\n\nJan 13, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027)**\n\n**The Robot Hit Its Target and the Line Still Came In Short: What Decides Whether a Picking Robot Passes Acceptance**\n\nAI picking robots in live grocery warehouses now regularly beat their own pick-rate targets, and the line can still come in short. In this talk I share what I learned getting vision-guided picking stations through customer acceptance tests: why a 95% per-item scan rate means only about 77% of five-item orders go through untouched, how to find the one step that actually limits the line, and why the way totes are filled upstream shows up later as failed picks.\n\nThe lessons apply to any vision-guided robot moving from a demo to a deployed system. Attendees leave with a short checklist for their next acceptance test.\n\n*About the Speaker*\n\n[Saad Mahboob](https://www.linkedin.com/in/saad-mahboob/) is a Senior Robotics Engineer in Stuttgart who takes AI picking robots from business case to live operation in customer warehouses. During his MSc in Robotics in London he picked online grocery orders by hand at a UK supermarket, at 220 items an hour, the same job his robots now do.\n\n**Robots in the Orchard: Lessons from a Decade of Agricultural Field Robotics**\n\nThis talk will present an overview of my lab's field robotics work in apple orchards, strawberry fields, and pastures, from counting and sizing fruit before harvest to picking berries and weeding under a corn canopy.\n\nAlong the way, it will highlight challenges regarding robustness and scale, as well as some of the system challenges addressed in our recent project FarmBrain, which moves heavy vision and planning jobs off the robot and onto a shared farm-wide computer. Attendees will leave with a practical picture of where agricultural robots work today and what still stands in the way.\n\n*About the Speaker*\n\nVolkan Isler is the Rajaram Family Professor of Computer Science at the University of Texas at Austin and a core member of Texas Robotics, where he leads the Robotics, Sensing and Networks lab.\n\n**From Single-Task Arms to General Purpose Robots: The Data Behind Each Leap**\n\nTen years ago a robot did one job in one cell, and it ran on code, not data. Today a single policy can take a language instruction and attempt tasks it was never explicitly trained on, across different robot bodies. This opening session of the robotics series traces how that happened by following the data. Single-task policies learned from a few hundred demonstrations collected in one lab. Cross-embodiment datasets such as Open X-Embodiment and DROID pooled episodes from many labs and many robots. Vision-language-action models added internet-scale images and text on top of robot episodes. Each step toward generality came from a change in what the robot learned from.\n\nWe will then look at where the trajectory points. The next sources of data are simulation, world models, human video, and deployed fleets, and each brings its own gaps and failure modes. As collection scales, the hard problem shifts from getting data to knowing what is in it. We will open DROID in Voxel51 to show what that looks like in practice: what a general purpose policy has actually seen, and what it still needs to see.\n\n*About the Speaker*\n\n[Dan Gural](https://www.linkedin.com/in/daniel-gural/) leads technical partnerships at Voxel51, where he's building the Physical AI Workbench, a platform that connects real-world sensor data with realistic simulation to help engineers better understand, validate, and improve their perception systems.\n\n**Faster Physical AI Development with CoreWeave**\n\nBuilding robots and autonomous systems means training on huge multimodal datasets, running simulation at scale, and iterating on models quickly. In this short session, CoreWeave's Head of Physical AI shares how teams are building their physical AI infrastructure today, where the bottlenecks are, and what is coming next to make it easier to go from data to deployed models.\n\n*About the Speaker*\n\n[Justin Hodges](https://www.linkedin.com/in/justin-hodges-ph-d-3432a58b/), Ph.D. is Head of Physical AI at CoreWeave, where he works with robotics and autonomous systems teams to build and scale the infrastructure behind their models.",
+    "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317750311/",
+    "sources": [
+      {
+        "platform": "meetup",
+        "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317750311/",
+        "label": "Ver en Meetup"
+      }
+    ],
+    "location": "Online event,",
+    "online": true,
+    "organizer": "México City AI, Machine Learning and Computer Vision Meetup",
+    "dtstart": "2027-01-13T11:00:00-06:00",
+    "dtend": "2027-01-13T13:00:00-06:00",
+    "tags": [
+      "ai",
+      "data",
+      "frontend",
+      "python"
+    ],
+    "source": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/ical",
+    "country": "",
+    "country_code": "",
+    "state": "",
+    "state_code": "",
+    "city": "",
+    "city_code": "",
+    "address": "",
+    "hash_key": "jan 13 physical ai meetup general purpos_2027-01-13T16:00:00+00:00"
+  },
+  {
+    "title": "Kong Mexico City|Kong Konnect 2027: Platform Roadmap & Vision|Online",
+    "description": "Kong/MEXICO-CITY\nAI is moving out of pilots and into production. That shift raises the questions leaders care about most: What does it cost? Who controls it? How fast can we ship?\n\nIn this webinar, Kong product leaders share the Kong Konnect vision for 2027. You’ll see how one AI Connectivity Platform helps enterprises scale APIs, models, agents, and events without scaling risk or spend.\nWe’ll start with what’s already live: AI Cost Management, Token Vault for Kong Identity, and Kong Catalog. Then we’ll show how the roadmap builds on that foundation to give finance, security, and platform teams a shared view of every connection.\n\nGoverning traffic at the infrastructure layer removes duplicated effort across teams and shortens time to market for new digital products. You’ll learn how Konnect’s 2027 direction ties AI and API investments to measurable business outcomes. We’ll also show how AI Cost Management and metering make agent and model spend visible and easy to defend.\n\nWhether you’re consolidating legacy API management or putting your first agents into production, you’ll leave with a clear picture of where Konnect is headed. You’ll also learn how to sequence your 2027 platform roadmap to consolidate tools and reduce operational overhead.\n\n**What you’ll learn:**\n\n* How Konnect’s 2027 direction connects AI and API investments to measurable business outcomes\n* How AI Cost Management and metering make agent and model spend visible and easy to defend\n* How to sequence your 2027 platform roadmap to consolidate tools and reduce operational overhead",
+    "url": "https://www.meetup.com/kong-mexico-city/events/317749477/",
+    "sources": [
+      {
+        "platform": "meetup",
+        "url": "https://www.meetup.com/kong-mexico-city/events/317749477/",
+        "label": "Ver en Meetup"
+      }
+    ],
+    "location": "Online event,",
+    "online": true,
+    "organizer": "Kong Mexico City",
+    "dtstart": "2027-01-07T10:00:00-06:00",
+    "dtend": "2027-01-07T11:00:00-06:00",
+    "tags": [
+      "ai",
+      "backend",
+      "frontend",
+      "security",
+      "web"
+    ],
+    "source": "https://www.meetup.com/kong-mexico-city/events/ical",
+    "country": "",
+    "country_code": "",
+    "state": "",
+    "state_code": "",
+    "city": "",
+    "city_code": "",
+    "address": "",
+    "hash_key": "kong konnect 2027 platform roadmap visio_2027-01-07T16:00:00+00:00"
+  },
+  {
     "title": "GDG Tepic|Dev Fest 2026: Collaborative Innovation|México|Nayarit",
     "description": "Dev Fest 2026 brings together GDG Tepic and Instituto Tecnológico de Tepic's Computer Systems Engineering department for a day of innovation and collaboration. Engage in workshops and networking with developers and tech enthusiasts. Be at the forefront of technology in Tepic by securing your spot today.",
     "url": "https://gdg.community.dev/events/details/google-gdg-tepic-presents-dev-fest-2026-collaborative-innovation/",
@@ -453,35 +487,6 @@
     "hash_key": "de pewdiepie a produccin from pewdiepie _2026-12-16T00:00:00+00:00"
   },
   {
-    "title": "Claude Community|New Delhi  -  Claude Code Build Day|Online",
-    "description": "Get up-to-date information at: https://luma.com/claude-xspn",
-    "url": "https://luma.com/claude-xspn",
-    "sources": [
-      {
-        "platform": "luma",
-        "url": "https://luma.com/claude-xspn",
-        "label": "Ver en Luma"
-      }
-    ],
-    "location": "https://luma.com/event/evt-sTFQee9YnTRYuzE",
-    "online": true,
-    "organizer": "Claude Community",
-    "dtstart": "2026-12-15T04:30:00+00:00",
-    "dtend": "2026-12-15T10:30:00+00:00",
-    "tags": [
-      "frontend"
-    ],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "https://luma.com/event/evt-sTFQee9YnTRYuzE",
-    "hash_key": "new delhi claude code build day_2026-12-15T04:00:00+00:00"
-  },
-  {
     "title": "Rust-AICollective|AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)|Online",
     "description": "Get up-to-date information at: https://luma.com/aic-kc-roundtable30\n\nHosted by The AI Collective & 4 others",
     "url": "https://luma.com/aic-kc-roundtable30",
@@ -509,33 +514,6 @@
     "city_code": "",
     "address": "https://luma.com/event/evt-gTbeprq8kAXNmCx",
     "hash_key": "ai roundtable 30 what actually worked th_2026-12-14T18:00:00+00:00"
-  },
-  {
-    "title": "Claude Community|Bhopal  -  Claude Workshop|Online",
-    "description": "Get up-to-date information at: https://luma.com/claude-4582\n\nHosted by Aniket Sahu",
-    "url": "https://luma.com/claude-4582",
-    "sources": [
-      {
-        "platform": "luma",
-        "url": "https://luma.com/claude-4582",
-        "label": "Ver en Luma"
-      }
-    ],
-    "location": "https://luma.com/event/evt-fji2CEIUzdRHWN2",
-    "online": true,
-    "organizer": "Claude Community",
-    "dtstart": "2026-12-12T10:30:00+00:00",
-    "dtend": "2026-12-12T13:30:00+00:00",
-    "tags": [],
-    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
-    "country": "",
-    "country_code": "",
-    "state": "",
-    "state_code": "",
-    "city": "",
-    "city_code": "",
-    "address": "https://luma.com/event/evt-fji2CEIUzdRHWN2",
-    "hash_key": "bhopal claude workshop_2026-12-12T10:00:00+00:00"
   },
   {
     "title": "Claude Community|Mexico City  -  Supabase x Claude Community Build Day|México|Ciudad de México",
@@ -718,10 +696,9 @@
       "Google Cloud",
       "Google Workspace",
       "Web",
-      "Workshop / hands-on session",
-      "cloud"
+      "Workshop / hands-on session"
     ],
-    "source": "https://gdg.community.dev/gdg-cloud-mexico-city/",
+    "source": "https://gdg.community.dev/gdg-cdmx/",
     "country": "México",
     "country_code": "MX",
     "state": "",
@@ -937,7 +914,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Plaza México, Calle Maximino Ávila Camacho, Insurgentes San Borja, San Juan Malinaltongo, Ciudad de México, Benito Juárez, Ciudad de México, 03100, México",
+    "address": "Colonia Insurgentes Mixcoac, San Juan Malinaltongo, Ciudad de México, Benito Juárez, Ciudad de México, 03920, México",
     "hash_key": "from exceptions to signatures you can tr_2026-11-26T00:00:00+00:00"
   },
   {
@@ -1668,7 +1645,7 @@
     "hash_key": "de imgen a texto introduccin a paddleocr_2026-08-01T18:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI: Andres Matte, Kapso.ai|Online",
+    "title": "AI Builders MX|How I Use AI: Andres Matte, Kapso.ai|Online",
     "description": "Get up-to-date information at: https://luma.com/6liqe957\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/6liqe957",
     "sources": [
@@ -1680,13 +1657,14 @@
     ],
     "location": "https://luma.com/event/evt-OfU4EZmg85DhiSI",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-07-23T23:30:00+00:00",
     "dtend": "2026-07-24T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1782,7 +1760,7 @@
     "hash_key": "vibe coding caf_2026-07-10T22:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI: Juan Martínez|Online",
+    "title": "AI Builders MX|How I Use AI: Juan Martínez|Online",
     "description": "Get up-to-date information at: https://luma.com/3iyi3bsr\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/3iyi3bsr",
     "sources": [
@@ -1794,13 +1772,14 @@
     ],
     "location": "https://luma.com/event/evt-MVGGctuBiHzWfUZ",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-07-09T23:30:00+00:00",
     "dtend": "2026-07-10T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -1867,7 +1846,7 @@
     "hash_key": "ai coffee_2026-07-04T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI #7: WhatsApp Voicebots|Online",
+    "title": "AI Builders MX|How I Use AI #7: WhatsApp Voicebots|Online",
     "description": "Get up-to-date information at: https://luma.com/vhwcyvjr\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/vhwcyvjr",
     "sources": [
@@ -1879,13 +1858,14 @@
     ],
     "location": "https://luma.com/event/evt-PwXKYGUxITnF5Ku",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-06-24T23:00:00+00:00",
     "dtend": "2026-06-25T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -2357,7 +2337,7 @@
     "hash_key": "agreguemos mxico a legalize_2026-04-25T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|Zero to Agent: Mexico City|México|Ciudad de México",
+    "title": "AI Builders MX|Zero to Agent: Mexico City|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/wp947zvj\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero & 3 others",
     "url": "https://luma.com/wp947zvj",
     "sources": [
@@ -2369,13 +2349,14 @@
     ],
     "location": "Polanco, Ciudad de México, México",
     "online": false,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-04-25T15:00:00+00:00",
     "dtend": "2026-04-25T19:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -2620,7 +2601,7 @@
     "hash_key": "hermosillo claude code for everyone_2026-04-17T00:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI #6: Scaling to 1M users|Online",
+    "title": "AI Builders MX|How I Use AI #6: Scaling to 1M users|Online",
     "description": "Get up-to-date information at: https://luma.com/11fz6ef5\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/11fz6ef5",
     "sources": [
@@ -2632,13 +2613,14 @@
     ],
     "location": "https://luma.com/event/evt-SBK5c7p9LXcCYFE",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-04-16T23:00:00+00:00",
     "dtend": "2026-04-17T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -2815,9 +2797,9 @@
     "country_code": "MX",
     "state": "Colima",
     "state_code": "MX-COL",
-    "city": "Coquimatlán",
-    "city_code": "coquimatlan",
-    "address": "Centro, Coquimatlán, Colima, 28400, México",
+    "city": "Colima",
+    "city_code": "colima",
+    "address": "Centro, Colima, Municipio de Colima, Colima, 28000, México",
     "hash_key": "colima claude code for everyone_2026-04-10T00:00:00+00:00"
   },
   {
@@ -2848,7 +2830,7 @@
     "hash_key": "casa frutero coworking frutal 14_2026-04-08T22:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI #5: Image Manipulation|Online",
+    "title": "AI Builders MX|How I Use AI #5: Image Manipulation|Online",
     "description": "Get up-to-date information at: https://luma.com/wsj293yt\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/wsj293yt",
     "sources": [
@@ -2860,13 +2842,14 @@
     ],
     "location": "https://luma.com/event/evt-3QmmiVDsImuKFFB",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-04-01T23:00:00+00:00",
     "dtend": "2026-04-02T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -3332,11 +3315,11 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Universidad Nacional Autónoma de México, Avenida Ciudad Universitaria, Jardines del Pedregal, San Ángel, Ciudad de México, Álvaro Obregón, Ciudad Universitaria, Ciudad de México, 04360, México",
+    "address": "Universidad Nacional Autónoma de México, Circuito Zona Deportiva, Jardines del Pedregal, Ciudad de México, Coyoacán, Ciudad Universitaria, Ciudad de México, 04360, México",
     "hash_key": "pytonotion serpientes nubes y guas de es_2026-03-06T22:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI #4: OpenClaw|Online",
+    "title": "AI Builders MX|How I Use AI #4: OpenClaw|Online",
     "description": "Get up-to-date information at: https://luma.com/5ivardas\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/5ivardas",
     "sources": [
@@ -3348,13 +3331,14 @@
     ],
     "location": "https://luma.com/event/evt-utuQiZ6tlVbHWXw",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-03-06T00:00:00+00:00",
     "dtend": "2026-03-06T01:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -4309,7 +4293,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Calle Monte Líbano, Lomas de Chapultepec 2ª Sección, Lomas de Chapultepec, Ciudad de México, Miguel Hidalgo, Ciudad de México, 11000, México",
+    "address": "Calle Monte Líbano, Lomas de Chapultepec 6ª Sección, Lomas de Chapultepec, Ciudad de México, Miguel Hidalgo, Ciudad de México, 11000, México",
     "hash_key": "evoluciona tu relacin con el dinero by p_2026-02-24T14:00:00+00:00"
   },
   {
@@ -4596,7 +4580,7 @@
     "hash_key": "coworking frutal work and chill 3_2026-02-20T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI #3: Midjourney|Online",
+    "title": "AI Builders MX|How I Use AI #3: Midjourney|Online",
     "description": "Get up-to-date information at: https://luma.com/d342anny\n\nHosted by Javier Rivero, Ben Kim & Ricardo García",
     "url": "https://luma.com/d342anny",
     "sources": [
@@ -4608,13 +4592,14 @@
     ],
     "location": "https://luma.com/event/evt-WUg9IsqZP5MKL4B",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-02-19T23:30:00+00:00",
     "dtend": "2026-02-20T00:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -4762,7 +4747,7 @@
     "hash_key": "coworking frutal work and chill 2_2026-02-13T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI – Vol 2|Online",
+    "title": "AI Builders MX|How I Use AI – Vol 2|Online",
     "description": "Get up-to-date information at: https://luma.com/lgd37763\n\nHosted by Javier Rivero & 3 others",
     "url": "https://luma.com/lgd37763",
     "sources": [
@@ -4774,13 +4759,14 @@
     ],
     "location": "https://luma.com/event/evt-rYB4HiifBPDm7LU",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-02-13T00:00:00+00:00",
     "dtend": "2026-02-13T00:30:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -5050,7 +5036,7 @@
     "hash_key": "claude code meetup mexico city_2026-02-03T22:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|v0 Prompt to Production – Mexico City|México|Ciudad de México",
+    "title": "AI Builders MX|v0 Prompt to Production – Mexico City|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/fdg8riz2\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero & Ben Kim",
     "url": "https://luma.com/fdg8riz2",
     "sources": [
@@ -5062,13 +5048,14 @@
     ],
     "location": "Hipódromo, Ciudad de México, México",
     "online": false,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-01-31T15:00:00+00:00",
     "dtend": "2026-01-31T18:30:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -5164,7 +5151,7 @@
     "hash_key": "30 aos programando lecciones aprendidas _2026-01-29T00:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|Diseña usando AI|Online",
+    "title": "AI Builders MX|Diseña usando AI|Online",
     "description": "Get up-to-date information at: https://luma.com/5nq96pxw\n\nHosted by Javier Rivero",
     "url": "https://luma.com/5nq96pxw",
     "sources": [
@@ -5176,13 +5163,14 @@
     ],
     "location": "https://luma.com/event/evt-H4WPxCoPFcne2bC",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-01-28T23:00:00+00:00",
     "dtend": "2026-01-29T02:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -5220,7 +5208,7 @@
     "hash_key": "casa frutero coworking frutal 4_2026-01-28T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|Diseña usando AI|Online",
+    "title": "AI Builders MX|Diseña usando AI|Online",
     "description": "Get up-to-date information at: https://luma.com/ubxd600w\n\nHosted by Javier Rivero",
     "url": "https://luma.com/ubxd600w",
     "sources": [
@@ -5232,13 +5220,14 @@
     ],
     "location": "https://luma.com/event/evt-IWVh1A0cdphlpRP",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2026-01-27T23:00:00+00:00",
     "dtend": "2026-01-28T02:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -7471,7 +7460,7 @@
     "hash_key": "coworking frutal 16_2025-10-08T16:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|How I Use AI – Vol 1|Online",
+    "title": "AI Builders MX|How I Use AI – Vol 1|Online",
     "description": "Get up-to-date information at: https://luma.com/pi3ebsn2\n\nHosted by Javier Rivero",
     "url": "https://luma.com/pi3ebsn2",
     "sources": [
@@ -7483,13 +7472,14 @@
     ],
     "location": "https://luma.com/event/evt-gCpfBqRDQhEOJf9",
     "online": true,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2025-10-07T22:00:00+00:00",
     "dtend": "2025-10-07T23:00:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "",
     "country_code": "",
     "state": "",
@@ -7806,7 +7796,7 @@
     "hash_key": "build with claude code_2025-09-12T00:00:00+00:00"
   },
   {
-    "title": "v0 Prompt to Production Mexico City|From Idea to MVP: Construye tu propia app usando AI|México|Ciudad de México",
+    "title": "AI Builders MX|From Idea to MVP: Construye tu propia app usando AI|México|Ciudad de México",
     "description": "Get up-to-date information at: https://luma.com/r8rwqnn9\n\nAddress:\nCheck event page for more details.\n\nHosted by Javier Rivero",
     "url": "https://luma.com/r8rwqnn9",
     "sources": [
@@ -7818,13 +7808,14 @@
     ],
     "location": "Ciudad de México, Mexico",
     "online": false,
-    "organizer": "v0 Prompt to Production Mexico City",
+    "organizer": "AI Builders MX",
     "dtstart": "2025-09-11T23:00:00+00:00",
     "dtend": "2025-09-12T02:30:00+00:00",
     "tags": [
-      "ai"
+      "ai",
+      "frontend"
     ],
-    "source": "https://luma.com/fdg8riz2",
+    "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-dXKY5yt0FSICFuq",
     "country": "México",
     "country_code": "MX",
     "state": "Ciudad de México",
@@ -11792,7 +11783,7 @@
     "state_code": "MX-CMX",
     "city": "Ciudad de México",
     "city_code": "cdmx",
-    "address": "Calle Lago Ladoga, Modelo Pensil, Polanco, Ciudad de México, Miguel Hidalgo, Ciudad de México, 11450, México",
+    "address": "Privada Primera Lago Ladoga, Modelo Pensil, Polanco, Ciudad de México, Miguel Hidalgo, Ciudad de México, 11450, México",
     "hash_key": "padel club x fintual_2024-10-24T14:00:00+00:00"
   },
   {
