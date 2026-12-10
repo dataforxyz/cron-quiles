@@ -1204,119 +1204,14 @@ LOCATION:https://luma.com/event/evt-1yoOERGPlBREeXH
 X-CRONQUILES-ADDRESS:https://luma.com/event/evt-1yoOERGPlBREeXH
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GDG CDMX|Devfest 2026: Ciudad de México|México|
-DTSTART:20261209T080000
-CATEGORIES:AI,AI - Gemini,Android,Community Building,Conference,DevFest,Go
- ogle Cloud,Google Workspace,Web,Workshop / hands-on session
-DESCRIPTION:Devfest 2026 en la Ciudad de México es el evento imperdible p
- ara desarrolladores\, entusiastas de la tecnología e innovadores. Explora
-  nuevas fronteras tecnológicas y conecta con otros apasionados. Únete a 
- esta inspiradora comunidad y descubre las emocionantes propuestas. Reserva
-  tu lugar hoy para no perder esta oportunidad única.
-LOCATION:Tecnológico de Monterrey\, Campus Ciudad de México\, Prolongaci
- ón Canal de Miramontes\, Ciudad de México
-X-CRONQUILES-ADDRESS:Tecnológico de Monterrey\, Campus Ciudad de México\
- , Prolongación Canal de Miramontes\, Ciudad de México
-X-CRONQUILES-COUNTRY:México
-X-CRONQUILES-COUNTRY-CODE:MX
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:México City AI\, Machine Learning and Computer Vision Meetup|Dec 
- 10 - AI\, ML and Computer Vision Meetup|Online
-DTSTART:20261210T110000
-CATEGORIES:ai,backend,cloud,data,frontend
-DESCRIPTION:México City AI\, Machine Learning and Computer Vision Meetup\
- nJoin our virtual meetup to hear talks from experts on cutting-edge topics
-  across AI\, ML\, and computer vision.\n\n**Date\, Time and Location**\n\n
- Dec 10\, 2026\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](
- https://voxel51.com/events/ai-ml-and-computer-vision-meetup-december-10-20
- 26)**\n\n**Your mAP is fine. Your slices are not. Finding the images that 
- actually matter**\n\nA single mAP can look acceptable while one slice is u
- nusable\, small objects\, occlusion\, or a confused class. I will run a pr
- etrained detector on a few hundred public images (COCO-style\, not a produ
- ction crawl)\, report the headline metric\, then break the same run by sli
- ce and walk through the worst samples.\n\nThe claim is modest: you do not 
- need a million images or a trained-from-scratch model to see what the mean
-  is hiding\, and you cannot relabel everything\, so the next labeling budg
- et should follow those slices. No employer data and no confidential dashbo
- ards.\n\n*About the Speaker*\n\n[Amandeep Jiddewar](https://www.linkedin.c
- om/in/amanfj/) is a Machine Learning Engineer at Pinterest\, with prior wo
- rk in U.S. manufacturing analytics (CertainTeed / Saint-Gobain) and market
- place allocation (QuinStreet). Emory Goizueta MSBA (2019)\, Kaggle Expert.
-  This talk is in his personal capacity and does not represent his current 
- or prior employers.\n\n**Production AI Agents: Tool Use\, Evaluation\, Gua
- rdrails and Observability**\n\nBuilding an AI agent is easy. Knowing wheth
- er it is behaving reliably in production is much harder. This session expl
- ores how to evaluate agents that use tools and external systems\, includin
- g tool-call validation\, tracing\, observability\, failure analysis\, guar
- drails\, permissions\, and human review.\n\nAttendees will learn practical
-  patterns for understanding not just what an agent answered\, but why it a
- cted and whether the action was safe.\n\n*About the Speaker*\n\n[Akshay Ta
- lathi](https://www.linkedin.com/in/akshaytalathi/) is a Vice President at 
- Goldman Sachs with over 10 years of experience building large-scale\, clou
- d-native\, and distributed systems across financial services and technolog
- y. His current focus is GenAI and agentic AI\, including production AI age
- nts\, MCP\, enterprise integrations\, guardrails\, observability\, and rel
- iable AI-driven workflows.\n\n**From Virtual Worlds to Physical AI: Buildi
- ng Simulation Pipelines That Survive the Real World**\n\nRobots are moving
-  beyond perception systems that only detect and classify objects toward sy
- stems that must understand a scene\, learn behaviors\, and act in the phys
- ical world. In this talk\, I’ll show a practical Physical AI workflow us
- ing OpenUSD\, BowerBot\, NVIDIA Isaac Sim and Isaac Lab to build a robot
- ’s virtual world\, including its body\, cameras\, sensors\, and environm
- ent.\n\nWe’ll explore how demonstrations and reinforcement learning can 
- teach behaviors in simulation\, how vision and sensor data become observat
- ions for a robot policy\, and what needs to match when transferring that b
- ehavior to real hardware. The demo follows a small robot from a simulated 
- environment toward a real-world task\, exposing both the power and the lim
- itations of sim-to-real.\n\nThe goal is to make the path from pixels to ac
- tions concrete for computer vision and machine learning practitioners.\n\n
- *About the Speaker*\n\n[Arturo Morales Rangel](https://www.linkedin.com/in
- /arturo-morales-rangel) is the founder of Binary Core LLC\, a Physical AI 
- engineering company working across simulation\, perception\, robot learnin
- g\, and deployment.\n\n**Prompting Video-Language Models in Production: Le
- ssons from Enterprise Video Tagging and Evaluation**\n\nVideo-language mod
- els can now describe\, tag and answer questions about long-form video\, bu
- t production results depend heavily on prompt design and evaluation. This 
- talk shares field lessons from deploying such models for media\, news\, st
- reaming and sports organizations\, including how to structure prompts for 
- consistent\, schema-bound outputs across hours of footage.\n\nOn one sport
- s video-tagging project\, consolidating the prompt definitions cut estimat
- ed processing cost about 3x\, and about 90% of the originally reported iss
- ues were later resolved through prompting alone. I'll also walk through bu
- ilding evaluation frameworks for video outputs\, including for hard domain
- s like egocentric video\, and what changes when migrating between model ve
- rsions.\n\nAttendees will leave with reusable prompt patterns and an evalu
- ation checklist they can apply to their own video pipelines.\n\n*About the
-  Speaker*\n\n[Yash Gugale](https://www.linkedin.com/in/yashgugale/) is a S
- enior Forward Deployed Engineer at TwelveLabs in New York\, integrating vi
- deo foundation models (Marengo for embeddings and search\, Pegasus for vid
- eo-language understanding) for media\, news\, streaming and sports custome
- rs. He previously spent about six years in video streaming engineering at 
- Peloton and Samsung TV Plus\, and holds an MS in Computer Graphics Technol
- ogy from Purdue.\n\n**Giving Physical AI a Voice with Deepgram**\n\nRobots
- \, devices and agents are starting to talk back\, and voice is quickly bec
- oming the most natural way to work with physical AI. In this lightning tal
- k\, Dana Sacco shows how developers can add real-time speech-to-text\, tex
- t-to-speech and voice agents to their projects with Deepgram's APIs.\n\nSh
- e walks through where a voice layer fits in a physical AI system and what 
- makes a voice agent feel responsive in the real world. She closes with a s
- imple pattern attendees can try on their own robot or device project.\n\n*
- About the Speaker*\n\n[Dana Sacco](https://www.linkedin.com/in/danaesacco/
- ) is a Senior AI Community Engineer at Deepgram\, where she works on devel
- oper relations and hands-on workshops.\nShe hosts builder events and works
- hops on voice agents at Deepgram's community hub in San Francisco.
-LOCATION:Online event\,
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rust-AICollective|From AI Hype to Actual Impact (w/ The AI Collect
- ive)|Online
-DTSTART:20261210T190000Z
+SUMMARY:Rust-AICollective|Open vs Closed: Who Owns the Future of AI? (w/ T
+ he AI Collective)|Online
+DTSTART:20261212T070000Z
 CATEGORIES:ai
-DESCRIPTION:Get up-to-date information at: https://luma.com/aic-gl-12\n\nH
- osted by The AI Collective\, Adelina Martiniuc & Adelina Martiniuc
-LOCATION:https://luma.com/event/evt-w5kL9z7mEreKiYc
-X-CRONQUILES-ADDRESS:https://luma.com/event/evt-w5kL9z7mEreKiYc
+DESCRIPTION:Get up-to-date information at: https://luma.com/aic-na-12-12\n
+ \nHosted by The AI Collective & Shadrack Otieno
+LOCATION:https://luma.com/event/evt-GQbzsQDARaUf1DE
+X-CRONQUILES-ADDRESS:https://luma.com/event/evt-GQbzsQDARaUf1DE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rust-AICollective|AI Roundtable #30: What Actually Worked: The Mos
@@ -1528,6 +1423,14 @@ DESCRIPTION:México City AI\, Machine Learning and Computer Vision Meetup\
 LOCATION:Online event\,
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Claude Community|Kolkata  -  Claude Build Day|Online
+DTSTART:20270116T043000Z
+CATEGORIES:frontend
+DESCRIPTION:Get up-to-date information at: https://luma.com/claude-xrjz
+LOCATION:https://luma.com/event/evt-KNZ2rp6bFALTeAb
+X-CRONQUILES-ADDRESS:https://luma.com/event/evt-KNZ2rp6bFALTeAb
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:México City AI\, Machine Learning and Computer Vision Meetup|Jan 
  21 - AI\, ML and Computer Vision Meetup|Online
 DTSTART:20270121T110000
@@ -1650,13 +1553,25 @@ DESCRIPTION:México City AI\, Machine Learning and Computer Vision Meetup\
  look at what is coming next.\n\n*About the Speaker*\n\n[Narendra Kumar Vad
  apalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Fie
  ld Engineer at CoreWeave\, where he has helped customers design and scale 
- AI infrastructure since 2024.\n\n**Robot Brains and Models with Voxel51**\
- n\n*About the Speaker*\n\n[Brent Griffin](https://www.linkedin.com/in/bren
- t-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51\
- , specializing in low-cost learning on unstructured data at scale. He prev
- iously built and led the perception group at Agility Robotics and was an a
- ssistant research scientist at the University of Michigan\, working at the
-  intersection of computer vision\, control\, and robot learning.
+ AI infrastructure since 2024.\n\n**Better Lucky than Good: How to Plan Rob
+ ot Data Collection for Imitation Learning Before the First Demo**\n\nRobot
+  algorithms used to be built by teams of specialists engineering each modu
+ le. Now\, with imitation learning\, one developer can teach a robot a skil
+ l from demonstrations\, making training data the new currency in robotics.
+  But data is expensive: DROID took 50 people a year to collect.\n\nSo whic
+ h scenes should you collect? Using a low-cost SO-101 arm and Voxel51\, I'l
+ l show how the right data turns a failing policy into a working one. Then 
+ I'll share a surprising result: across simulated and real robot tasks\, ra
+ ndom scene selection outperforms most structured collection strategies.\n\
+ nI'll explain why with three simple diagnostics you can compute before rec
+ ording a single demonstration\, and show two stochastic modifications that
+  let structured strategies match or beat random at the same budget.\n\n*Ab
+ out the Speaker*\n\n[Brent Griffin](https://www.linkedin.com/in/brent-grif
+ fin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specia
+ lizing in low-cost ML for Physical AI. Previously\, he was the Perception 
+ Lead at Agility Robotics and an assistant research scientist at the Univer
+ sity of Michigan conducting research at the intersection of computer visio
+ n\, control\, and robot learning.
 LOCATION:Online event\,
 END:VEVENT
 BEGIN:VEVENT
@@ -1824,6 +1739,72 @@ DESCRIPTION:México City AI\, Machine Learning and Computer Vision Meetup\
  xel51**\n\n*About the Speaker*\n\n[Eric Hofesmann](https://www.linkedin.co
  m/in/eric-hofesmann/) is a Customer Success Machine Learning Engineer at V
  oxel51.
+LOCATION:Online event\,
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:México City AI\, Machine Learning and Computer Vision Meetup|Marc
+ h 11 - MCP\, Agents and Skills Meetup|Online
+DTSTART:20270311T110000
+CATEGORIES:ai,backend,cloud,data,devops,frontend,python,security
+DESCRIPTION:México City AI\, Machine Learning and Computer Vision Meetup\
+ nJoin our virtual meetup to hear talks from experts on cutting-edge topics
+  across MCP\, Agents and Skills.\n\n**Date\, Time and Location**\n\nMar 11
+ \, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https:
+ //voxel51.com/events/mcp-agents-skills-meetup-march-11-2027)**\n\n**Agents
+  You Can Audit: Making MCP-Connected Agents Accurate on Enterprise Data**\
+ n\nConnecting an agent to company data through MCP is the easy part\; gett
+ ing answers that are actually correct is not. Agents that query ledgers\, 
+ warehouses and business systems routinely return fluent but wrong numbers:
+  hallucinated totals\, stale results and metrics computed with the wrong d
+ efinition.\n\nThis talk walks through the patterns that fix it: query-firs
+ t tool design instead of stuffing data into context\, semantic definitions
+  exposed as tools so agents use the same metric logic as the business\, ro
+ w-level citations so every figure can be traced back to the source\, and e
+ val harnesses that catch accuracy regressions before they ship. Includes c
+ ode examples and a live walkthrough of an agent answering finance question
+ s with verifiable citations.\n\n*About the Speaker*\n\n[Will Bunting](http
+ s://www.linkedin.com/in/willbunting/) is the CEO of Vuon AI\, which helps 
+ teams put AI agents on top of their own data with accuracy and traceabilit
+ y built in. Before founding Vuon\, he spent nearly nine years at Stripe as
+  a Staff Engineer and Technical Lead\, building financial infrastructure u
+ sed by millions of businesses. Earlier he worked at MITRE. He studied at t
+ he University of Maryland.\n\n**Guardrails for Agentic AI: Least-Privilege
+  Tools\, MCP Safety and Evaluation in CI**\n\nAI agents that call tools th
+ rough MCP and read private data fail in ways demos never show: over-permis
+ sioned tools\, prompt injection\, answers without sources and silent regre
+ ssions. This talk walks through a practical guardrail stack for production
+  agents.\n\nWe cover least-privilege tool and MCP server design\, retrieva
+ l with citations\, an evaluation suite that runs in CI\, human approval ga
+ tes for risky actions\, and observability for audit. Attendees leave with 
+ a checklist and reference architecture they can apply to their own agents.
+ \n\n*About the Speaker*\n\n[Sandeep Vattikuti](https://www.linkedin.com/in
+ /sandeepvattikuti) is a Principal Engineer and Platform Architect at StayH
+ api with 19 years of experience across cloud architecture\, data engineeri
+ ng and DevSecOps. He builds GenAI and agentic AI platforms using the Claud
+ e API\, LangChain\, LangGraph and RAG\, and is the author of "MLOps: Engin
+ eering Machine Learning Systems".\n\n**Testing the Context an AI Agent Act
+ ually Retrieved**\n\nAn agent’s answer doesn’t tell you whether the ri
+ ght context came from search or from a link in a retrieved note. Using Lor
+ evell\, my local-first memory project\, I’ll trace both paths with a sma
+ ll public Markdown fixture. Then I’ll archive the linked note and show h
+ ow a regression check catches the missing context even when search still f
+ inds the right starting note.\n\nAttendees leave with two assertions they 
+ can use to test their own agent’s retrieval pipeline. I’m based in Ben
+ galuru and can confirm timing with the organizers if selected.\n\n*About t
+ he Speaker*\n\n[Archit Singh](https://www.linkedin.com/in/archit15singh/) 
+ is a senior software engineer and open-source builder in Bengaluru. He bui
+ lds Lorevell\, a local-first agent memory project\, and spoke at PyCon Ind
+ ia 2025 on architecting stateful reasoning.\n\n**Agents in Self-Serve: Put
+ ting the Voxel51 Agent to Work on Your Own Data**\n\nIn this short session
+ \, Adonai will show the agent built into the Voxel51 visual AI data platfo
+ rm working live on a fresh self-serve workspace: loading a dataset\, findi
+ ng and curating the right samples\, labeling\, and tracking down model fai
+ lure modes from plain-language requests. You'll see where the agent saves 
+ the most time\, where a human should stay in the loop\, and how to try it 
+ free on your own data.\n\n*About the Speaker*\n\n[Adonai Vera](https://www
+ .linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel a
+ t Voxel51 with over 7 years of experience building computer vision and mac
+ hine learning models using TensorFlow\, Docker\, and OpenCV.
 LOCATION:Online event\,
 END:VEVENT
 BEGIN:VEVENT
