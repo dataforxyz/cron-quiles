@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:47:57.454437+00:00",
-  "total_events": 154,
+  "generated_at": "2026-12-11T15:24:37.825162+00:00",
+  "total_events": 155,
   "city": "Online",
   "communities": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "name": "FinTech México",
-      "description": "Comunidad FinTech México. FinTech México Week, Fuckup Nights y eventos de la comunidad (Ciudad de México).",
+      "description": "Comunidad FinTech México. Eventos sobre fintech, sistemas transaccionales y escalamiento (Ciudad de México).",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/02t893pf",
+          "url": "https://luma.com/eofagheq",
           "label": "Luma"
         }
       ]
@@ -3545,7 +3545,7 @@
       "tags": [
         "security"
       ],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3572,7 +3572,7 @@
       "dtstart": "2026-05-15T00:00:00+00:00",
       "dtend": "2026-05-15T00:50:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3715,7 +3715,7 @@
       "dtstart": "2026-08-26T22:00:00+00:00",
       "dtend": "2026-08-26T23:00:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3869,6 +3869,35 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-gTbeprq8kAXNmCx",
       "hash_key": "ai roundtable 30 what actually worked th_2026-12-14T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Off Your Plate: Let AI Handle It (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-12-17\n\nHosted by The AI Collective & Thamanna",
+      "url": "https://luma.com/aic-du-12-17",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-12-17",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-nLCT22vOm7yNpIr",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-17T15:00:00+00:00",
+      "dtend": "2026-12-17T17:30:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-nLCT22vOm7yNpIr",
+      "hash_key": "off your plate let ai handle it w the ai_2026-12-17T14:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|AI and Audit: Prospects, Risks and What Comes Next|Online",
