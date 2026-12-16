@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:11:21.514963+00:00",
+  "generated_at": "2026-12-16T08:53:42.452237+00:00",
   "total_events": 163,
   "city": "Online",
   "communities": [
@@ -31,23 +31,12 @@
       ]
     },
     {
-      "name": "DevOps Workshop",
-      "description": "Aprende cómo aplicar diferentes tecnologías para construir un producto. En este grupo vas a mejorar tu conocimiento de diferentes sistemas operativos.",
-      "links": [
-        {
-          "platform": "meetup",
-          "url": "https://www.meetup.com/devops-workshop",
-          "label": "Meetup"
-        }
-      ]
-    },
-    {
       "name": "FinTech México",
-      "description": "Comunidad FinTech México. FinTech México Week, Fuckup Nights y eventos de la comunidad (Ciudad de México).",
+      "description": "Comunidad FinTech México. Eventos sobre fintech, sistemas transaccionales y escalamiento (Ciudad de México).",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/02t893pf",
+          "url": "https://luma.com/eofagheq",
           "label": "Luma"
         }
       ]
@@ -60,6 +49,17 @@
           "platform": "luma",
           "url": "https://luma.com/FFMexico2026",
           "label": "Luma"
+        }
+      ]
+    },
+    {
+      "name": "HTML5 CDMX",
+      "description": "Desarrollo web, estándares W3C y tecnologías de frontend.",
+      "links": [
+        {
+          "platform": "meetup",
+          "url": "https://www.meetup.com/html5-ciudad-de-mexico",
+          "label": "Meetup"
         }
       ]
     },
@@ -97,11 +97,11 @@
     },
     {
       "name": "Sudo FCiencias",
-      "description": "Sudo FCiencias (UNAM Facultad de Ciencias). Eventos sobre bases de datos, programación y tech (Ciudad de México).",
+      "description": "Sudo FCiencias es una comunidad estudiantil de la Facultad de Ciencias de la UNAM. En Sudo buscamos acercar el conocimiento tecnológico a todxs sin importar el nivel que tengas. No somos expertxs, somos Sudo.",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/e17fbtoo",
+          "url": "https://luma.com/sudo_fciencias_2026",
           "label": "Luma"
         }
       ]
@@ -145,17 +145,6 @@
         {
           "platform": "website",
           "url": "https://gdg.community.dev/gdg-san-francisco-de-campeche/",
-          "label": "Sitio web"
-        }
-      ]
-    },
-    {
-      "name": "GDG Tepic",
-      "description": "GDG Tepic is an independent group; our activities and the opinions expressed here should in no way be linked to Google, the corporation. To learn more about the GDG program, visit https://developers.google.com/community/gdg",
-      "links": [
-        {
-          "platform": "website",
-          "url": "https://gdg.community.dev/gdg-tepic/",
           "label": "Sitio web"
         }
       ]
@@ -1419,62 +1408,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-PrP4i8wg2oKljAl",
       "hash_key": "mexico venture capital report an overvie_2024-10-25T16:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|TechLab: Workshop Manipulación de datos de Python|México|",
-      "description": "Get up-to-date information at: https://luma.com/nzb89n7y\n\nAddress:\n Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX\n\nHosted by Mexico Tech Week & Intellectia Academy",
-      "url": "https://luma.com/nzb89n7y",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/nzb89n7y",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-25T21:30:00+00:00",
-      "dtend": "2024-10-26T02:30:00+00:00",
-      "tags": [
-        "python"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
-      "hash_key": "techlab workshop manipulacin de datos de_2024-10-25T20:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|TechLab: Workshop Análisis de Datos|México|",
-      "description": "Get up-to-date information at: https://luma.com/8dtqdfok\n\nAddress:\n Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX\n\nHosted by Mexico Tech Week & Intellectia Academy",
-      "url": "https://luma.com/8dtqdfok",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/8dtqdfok",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-25T21:30:00+00:00",
-      "dtend": "2024-10-26T02:30:00+00:00",
-      "tags": [],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "Florencia 31-Piso 9, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
-      "hash_key": "techlab workshop anlisis de datos_2024-10-25T20:00:00+00:00"
     },
     {
       "title": "Mexico Tech Week|Disconnect to connect con Tally|México|",
@@ -2928,7 +2861,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3093,7 +3026,7 @@
         "devops",
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3355,33 +3288,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-H4WPxCoPFcne2bC",
       "hash_key": "disea usando ai_2026-01-28T22:00:00+00:00"
-    },
-    {
-      "title": "OutGeek - Badass Pros|Mujeres en Tech Ciudad de México - OutGeekWomen|México|",
-      "description": "All the badass women in tech, are you in? #outgeekwomen",
-      "url": "https://www.eventbrite.com/e/mujeres-en-tech-ciudad-de-mexico-outgeekwomen-tickets-1354031136579",
-      "sources": [
-        {
-          "platform": "eventbrite",
-          "url": "https://www.eventbrite.com/e/mujeres-en-tech-ciudad-de-mexico-outgeekwomen-tickets-1354031136579",
-          "label": "Ver en Eventbrite"
-        }
-      ],
-      "location": "Co-Madre Lomas, Diagonal C. Montes Urales 455-Piso 1 y 2, Lomas - Virreyes, 6, Lomas - Virreyes, Lomas de Chapultepec III Secc, Miguel Hidalgo, Mexico City, CMX 06500, Mexico City, CMX",
-      "online": false,
-      "organizer": "OutGeek - Badass Pros",
-      "dtstart": "2026-02-05T18:00:00-06:00",
-      "dtend": "2026-02-05T20:30:00-06:00",
-      "tags": [],
-      "source": "Eventbrite",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "Co-Madre Lomas, Diagonal C. Montes Urales 455-Piso 1 y 2, Lomas - Virreyes, 6, Lomas - Virreyes, Lomas de Chapultepec III Secc, Miguel Hidalgo, Mexico City, CMX 06500, Mexico City, CMX",
-      "hash_key": "mujeres en tech ciudad de mxico outgeekw_2026-02-06T00:00:00+00:00"
     },
     {
       "title": "v0 Prompt to Production Mexico City|How I Use AI – Vol 2|Online",
@@ -3661,7 +3567,7 @@
       "tags": [
         "security"
       ],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3688,7 +3594,7 @@
       "dtstart": "2026-05-15T00:00:00+00:00",
       "dtend": "2026-05-15T00:50:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3804,7 +3710,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3831,7 +3737,7 @@
       "dtstart": "2026-08-26T22:00:00+00:00",
       "dtend": "2026-08-26T23:00:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3860,7 +3766,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3889,7 +3795,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3918,7 +3824,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3927,35 +3833,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-1yoOERGPlBREeXH",
       "hash_key": "vibe a thon exprs con ibm bob_2026-11-28T16:00:00+00:00"
-    },
-    {
-      "title": "GDG San Francisco de Campeche|Taller: Voces Temporales con IA|Online",
-      "description": "Explora el mundo de la inteligencia artificial aplicada al cálculo de tiempos en grabaciones en este taller. Aprende a utilizar herramientas de IA para prever y optimizar el tiempo de tus proyectos. Mejora tus habilidades y conecta con otros entusiastas de la tecnología. ¡No te lo pierdas!",
-      "url": "https://gdg.community.dev/events/details/google-gdg-san-francisco-de-campeche-presents-taller-voces-temporales-con-ia/",
-      "sources": [
-        {
-          "platform": "website",
-          "url": "https://gdg.community.dev/events/details/google-gdg-san-francisco-de-campeche-presents-taller-voces-temporales-con-ia/",
-          "label": "Ver sitio web"
-        }
-      ],
-      "location": "Online",
-      "online": true,
-      "organizer": "GDG San Francisco de Campeche",
-      "dtstart": "2026-12-15T18:00:00-06:00",
-      "dtend": "2026-12-15T21:00:00-06:00",
-      "tags": [
-        "Workshop / hands-on session"
-      ],
-      "source": "https://gdg.community.dev/gdg-san-francisco-de-campeche/",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "Online",
-      "hash_key": "taller voces temporales con ia_2026-12-16T00:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|Off Your Plate: Let AI Handle It (w/ The AI Collective)|Online",
@@ -4016,26 +3893,32 @@
       "hash_key": "ai and audit prospects risks and what co_2026-12-17T14:00:00+00:00"
     },
     {
-      "title": "DevOps Workshop|Frontier engineering ¿Ingeniería de frontera?|Online",
-      "description": "DevOps Workshop\nPues ya se nos fue el año, ¡pero esta es la última y nos vamos!.\n\nSeguro ya habrán visto este nuevo rol que ha surgido en la industria, el Forward or Frontier Deployment Engineer.\n\nEl desarrollo de software se ha dividido en dos: quienes cambiaron cómo trabajan con agentes de IA y quienes simplemente cambiaron sus herramientas de codificación. Los agentes de IA ahora pueden escribir código de forma autónoma, ejecutar pruebas, corregir fallas e iterar, cada vez más durante horas sin intervención humana.\n\nVamos a platicar de las nuevas expectativas y áreas de oportunidad, a la luz de la ola de despedidos que vimos en 2026.\n\nHasta entonces, ¡y felices fiestas!\n\nPublicaremos la URL a la brevedad.",
-      "url": "https://www.meetup.com/devops-workshop/events/317800368/",
+      "title": "HTML5 CDMX|Frontier engineering ¿Ingeniería de frontera?|Online",
+      "description": "HTML5 + JS  Ciudad de México\nPues ya se nos fue el año, ¡pero esta es la última y nos vamos!.\nSeguro ya habrán visto este nuevo rol que ha surgido en la industria, el Forward or Frontier Deployment Engineer.\nEl desarrollo de software se ha dividido en dos: quienes cambiaron cómo trabajan con agentes de IA y quienes simplemente cambiaron sus herramientas de codificación. Los agentes de IA ahora pueden escribir código de forma autónoma, ejecutar pruebas, corregir fallas e iterar, cada vez más durante horas sin intervención humana.\nVamos a platicar de las nuevas expectativas y áreas de oportunidad, a la luz de la ola de despedidos que vimos en 2026.\nHasta entonces, ¡y felices fiestas!\nPublicaremos la URL a la brevedad.",
+      "url": "https://www.meetup.com/html5-ciudad-de-mexico/events/317834870/",
       "sources": [
+        {
+          "platform": "meetup",
+          "url": "https://www.meetup.com/html5-ciudad-de-mexico/events/317834870/",
+          "label": "Ver en Meetup"
+        },
         {
           "platform": "meetup",
           "url": "https://www.meetup.com/devops-workshop/events/317800368/",
           "label": "Ver en Meetup"
         }
       ],
-      "location": "Online event,",
+      "location": "",
       "online": true,
-      "organizer": "DevOps Workshop",
+      "organizer": "HTML5 CDMX",
       "dtstart": "2026-12-17T19:00:00-06:00",
       "dtend": "2026-12-17T21:00:00-06:00",
       "tags": [
-        "devops",
-        "frontend"
+        "ai",
+        "frontend",
+        "web"
       ],
-      "source": "https://www.meetup.com/devops-workshop/events/ical",
+      "source": "https://www.meetup.com/html5-ciudad-de-mexico/events/ical",
       "country": "",
       "country_code": "",
       "state": "",
@@ -4046,38 +3929,33 @@
       "hash_key": "frontier engineering ingeniera de fronte_2026-12-18T00:00:00+00:00"
     },
     {
-      "title": "GDG Tepic|Dev Fest 2026: Collaborative Innovation|México|",
-      "description": "Dev Fest 2026 brings together GDG Tepic and Instituto Tecnológico de Tepic's Computer Systems Engineering department for a day of innovation and collaboration. Engage in workshops and networking with developers and tech enthusiasts. Be at the forefront of technology in Tepic by securing your spot today.",
-      "url": "https://gdg.community.dev/events/details/google-gdg-tepic-presents-dev-fest-2026-collaborative-innovation/",
+      "title": "GDG San Francisco de Campeche|Taller: Voces Temporales con IA parte 2|Online",
+      "description": "Explora la inteligencia artificial en el cálculo de tiempos de grabación en este taller. Aprende a prever y optimizar tiempos con herramientas de IA. Este evento ofrece la oportunidad de validar créditos y mejorar tus habilidades. Ideal para entusiastas de la tecnología que buscan conectar y aprender. ¡No te lo pierdas!",
+      "url": "https://gdg.community.dev/events/details/google-gdg-san-francisco-de-campeche-presents-taller-voces-temporales-con-ia-parte-2/",
       "sources": [
         {
           "platform": "website",
-          "url": "https://gdg.community.dev/events/details/google-gdg-tepic-presents-dev-fest-2026-collaborative-innovation/",
+          "url": "https://gdg.community.dev/events/details/google-gdg-san-francisco-de-campeche-presents-taller-voces-temporales-con-ia-parte-2/",
           "label": "Ver sitio web"
         }
       ],
-      "location": "Museo interactivo de ciencias e innovación de Nayarit, s/n Avenida de la Salud, Tepic",
-      "online": false,
-      "organizer": "GDG Tepic",
-      "dtstart": "2026-12-18T12:30:00-07:00",
-      "dtend": "2026-12-20T16:30:00-07:00",
+      "location": "Online",
+      "online": true,
+      "organizer": "GDG San Francisco de Campeche",
+      "dtstart": "2026-12-19T12:00:00-06:00",
+      "dtend": "2026-12-19T23:30:00-06:00",
       "tags": [
-        "AI",
-        "AI - Gemini",
-        "DevFest",
-        "Google Cloud",
-        "Workshop / hands-on session",
-        "security"
+        "Workshop / hands-on session"
       ],
-      "source": "https://gdg.community.dev/gdg-tepic/",
+      "source": "https://gdg.community.dev/gdg-san-francisco-de-campeche/",
       "country": "México",
       "country_code": "MX",
       "state": "",
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "Museo interactivo de ciencias e innovación de Nayarit, s/n Avenida de la Salud, Tepic",
-      "hash_key": "dev fest 2026 collaborative innovation_2026-12-18T18:00:00+00:00"
+      "address": "Online",
+      "hash_key": "taller voces temporales con ia parte 2_2026-12-19T18:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|Digital Tag #1: Tag, you're it (w/ The AI Collective)|Online",
@@ -4172,6 +4050,38 @@
       "city_code": "",
       "address": "",
       "hash_key": "jan 13 physical ai meetup general purpos_2027-01-13T16:00:00+00:00"
+    },
+    {
+      "title": "Kong Mexico City|Simplifying and securing Agent Identity with an AI Gateway|Online",
+      "description": "Kong/MEXICO-CITY\nEvery AI agent your team ships needs credentials to reach models, tools, and other agents. When each team handles that alone, secrets get hard-coded into agent code, access sprawls, and nobody can say which agent did what. For CTOs and security leaders, that gap creates real business risk across security, compliance, and audit.\nIn this webinar, we make the case for treating agents as non-human identities with scoped, short-lived, and auditable credentials. We’ll explore how you can leverage existing user identities from your existing corporate IdP, agent identities from agent registry or platform of choice, and leverage Gateways to both simplify development and limit the risk of stolen credentials. You’ll also see why enforcing credentials at the gateway beats every team building its own approach.\nKong governs connections at the traffic layer, so policy lives in the infrastructure instead of inside every agent. One control plane covers LLM, MCP, and agent-to-agent (A2A) traffic. Security and platform leaders get a shared view of which agent accessed what, with every action traced back to an identity.\n**What you’ll learn:**\n\n* How leveraging an AI gateway can simplify and streamline agentic development, while reducing security, compliance, and audit risk\n* Why enforcing credentials at the gateway beats every team building its own approach\n* How to attribute agent access and AI spend to the identities driving it",
+      "url": "https://www.meetup.com/kong-mexico-city/events/317834938/",
+      "sources": [
+        {
+          "platform": "meetup",
+          "url": "https://www.meetup.com/kong-mexico-city/events/317834938/",
+          "label": "Ver en Meetup"
+        }
+      ],
+      "location": "Online event,",
+      "online": true,
+      "organizer": "Kong Mexico City",
+      "dtstart": "2027-01-14T10:00:00-06:00",
+      "dtend": "2027-01-14T11:00:00-06:00",
+      "tags": [
+        "ai",
+        "frontend",
+        "security",
+        "web"
+      ],
+      "source": "https://www.meetup.com/kong-mexico-city/events/ical",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "",
+      "hash_key": "simplifying and securing agent identity _2027-01-14T16:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|Sparks: Make AI Sound Like You (w/ The AI Collective)|Online",
@@ -4296,6 +4206,67 @@
       "hash_key": "kolkata claude build day_2027-01-16T04:00:00+00:00"
     },
     {
+      "title": "Rust-AICollective|Make AI Deliver (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-ab-1-20\n\nHosted by The AI Collective & 4 others",
+      "url": "https://luma.com/aic-ab-1-20",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-ab-1-20",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-cV6f6PCO4rMkBN4",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2027-01-20T15:00:00+00:00",
+      "dtend": "2027-01-20T16:30:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-cV6f6PCO4rMkBN4",
+      "hash_key": "make ai deliver w the ai collective_2027-01-20T14:00:00+00:00"
+    },
+    {
+      "title": "Kong Mexico City|Crossing the Divide: How Agents Authenticate Beyond the Enterprise|Online",
+      "description": "Kong/MEXICO-CITY\nInside the enterprise, agent authentication is a problem you can manage. You own the identity provider, the tokens, and the policy. But agents need to perform tasks beyond your organizations’ borders - opening tickets in a partner’s system, querying a customer’s API, or handing off a task to another company’s agent. Now there are many identity providers, many definitions of trust, and a user whose identity has to survive the trip between them.\nAgents make this crossing harder than it was for traditional applications. They act on behalf of users, run unattended, chain calls across tools, and decide at runtime which systems to reach. The usual shortcuts: shared API keys, multiple service accounts - are neither secure nor scalable enough to be deployed reliably.\nUnfortunately, our industry is still catching up, and there is no one-size-fits all solution. Instead we have multiple solutions - OBO token exchange, ID-JAG, token vaulting, and emerging standards like identity chaining and transaction tokens. How do each of these work, what are the trade-offs, when are each a good fit, and how can we keep this complexity away from developers?\nIn this webinar we’ll walk through these different strategies giving practical grounded examples of each, including how and when to apply them.\n**What you’ll learn:**\n\n* Why agents break the trust assumptions that held for human users and traditional service-to-service traffic\n* How OBO, ID-JAG, identity chaining, and token vaulting work, and what each one assumes about the other side\n* How to pick the right pattern based on who controls the identity provider, the authorization server, and the target API\n* What an AI gateway does in each pattern, from token exchange to credential injection and refresh\n* How to carry user context, attenuate privileges, and keep an auditable delegation chain across organizational boundaries",
+      "url": "https://www.meetup.com/kong-mexico-city/events/317835079/",
+      "sources": [
+        {
+          "platform": "meetup",
+          "url": "https://www.meetup.com/kong-mexico-city/events/317835079/",
+          "label": "Ver en Meetup"
+        }
+      ],
+      "location": "Online event,",
+      "online": true,
+      "organizer": "Kong Mexico City",
+      "dtstart": "2027-01-21T10:00:00-06:00",
+      "dtend": "2027-01-21T11:00:00-06:00",
+      "tags": [
+        "ai",
+        "backend",
+        "security",
+        "web"
+      ],
+      "source": "https://www.meetup.com/kong-mexico-city/events/ical",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "",
+      "hash_key": "crossing the divide how agents authentic_2027-01-21T16:00:00+00:00"
+    },
+    {
       "title": "México City AI, Machine Learning and Computer Vision Meetup|Jan 21 - AI, ML and Computer Vision Meetup|Online",
       "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision.\n\n**Date, Time and Location**\n\nJan 21, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/ai-ml-and-computer-vision-meetup-january-21-2027)**\n\n**Verifier-Gated Generative Tutoring: When the LLM Writes Lessons but Never Decides Mastery**\n\nAdaptive tutors increasingly let LLMs both generate content and decide mastery — a risky coupling. dino.study separates those roles: models draft interactive lessons under verifier gates, while deterministic Python BKT + FSRS tracks mastery and review timing. I'll show the production architecture (Expo app + Bun API + Postgres prerequisite graphs), cost (\\~$0.04/lesson), and an honest LLM-simulated N=30/arm dry-run that is not a human peer-reviewed study.\n\nThe talk is code-forward with a live demo. Aimed at ML/CV practitioners curious about evaluation, mastery modeling, and shipping educational AI.\n\n*About the Speaker*\n\n[Animesh Alang](https://www.linkedin.com/in/animesh-alang-232713132) is a UCSC Computer Engineering junior building dino.study. He founded SlugAI, serves as President of CruzHacks, and was Cloud Track winner at NVIDIA Hack-a-Claw.\n\n**Building CAD for Machine Intelligence: The Future of AI-Driven Engineering**\n\nWhat does it take to build AI systems that can reason about geometry, design mechanical parts, and automate engineering workflows? In this talk, we introduce Quartz, a CAD system built for machine intelligence, and explore how high-performance geometry execution, reinforcement learning, and massively parallel environments enable AI agents to learn engineering through design and iteration.\n\nWe demonstrate how AI can create and modify complex assemblies while preserving editable CAD histories, and share our vision for the future of AI-driven engineering.\n\n*About the Speaker*\n\n[Debao Huang](https://www.linkedin.com/in/debao-huang/) is currently a Research Scientist at Spectral Labs, where he develops AI-native CAD systems and foundation models for automating engineering design. He obtained his Ph.D. in Electrical and Computer Engineering from The Ohio State University.\n\n**Does 70% Mean 70%? Building an Honest Tennis Win-Probability Engine**\n\nWhen a model says a tennis player has a 70% chance to win, does that player win 70% of the time? I built Tiebreak, a win-probability engine trained on about 900,000 ATP matches that layers surface-adjusted Elo, a point-by-point Markov chain and gradient boosting, updating live as a match unfolds.\n\nEarly versions looked better than they were because the same match leaked into both training and test data, and I show exactly how I caught it with a chronological, match-level split. Reliability diagrams then show where the model is calibrated and where it is overconfident.\n\nAttendees leave with a practical checklist for building and honestly evaluating any ML model that outputs probabilities.\n\n*About the Speaker*\n\n[Krrish Ghindani](https://www.linkedin.com/in/krrishghindani/) is a Data Science junior at the University of San Francisco on a full merit scholarship and leads USF's Data Science team at national competitions (1st place).\n\n**Can an Open-Weight Model Power a Physical AI Agent? Serving Gemma 4 on Google TPUs with Voxel51**\n\nIn this session, we'll deploy Google's Gemma 4 on Cloud TPUs using vLLM-TorchTPU and connect it to the Voxel51 Agent. Through a live demo and inference benchmarks, we'll explore how open-weight models can support Physical AI workflows, examining latency, throughput, and the infrastructure tradeoffs behind building reliable AI agents.\n\n*About the Speaker*\n\n[Adonai Vera](https://www.linkedin.com/in/adonai-vera/) is a Machine Learning Engineer and DevRel at Voxel51 with over 7 years of experience building computer vision and machine learning models using TensorFlow, Docker, and OpenCV.",
       "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317517597/",
@@ -4360,6 +4331,38 @@
       "hash_key": "ai barcelona community virtual gathering_2027-01-27T18:00:00+00:00"
     },
     {
+      "title": "Kong Mexico City|AI is Reaching Production Faster than the Governance Around it|Online",
+      "description": "Kong/MEXICO-CITY\nAs enterprises move from AI experimentation to production, governance is struggling to keep pace. The rise of autonomous agents, multi-model architectures, and AI-powered applications introduces new challenges around security, access control, cost, and operational accountability.\nWhile many organizations have established AI governance frameworks, translating those policies into enforceable controls remains a significant challenge. Where should enterprises focus their efforts first, and how can they establish effective governance without slowing innovation?\nJoin Kong as we explore the practical steps enterprises can take to operationalize AI governance and build a foundation for secure, scalable AI adoption.\n**What you'll learn:**\n\n* How agentic AI is changing the enterprise governance landscape\n* Where traditional AI governance approaches fall short\n* Which governance capabilities to prioritize as AI adoption scales\n* How to establish visibility, agent identity, access controls, runtime policy enforcement, and AI cost management\n* How sovereign AI architectures can help enterprises retain control over their AI infrastructure and data\n* How a unified AI connectivity layer can turn governance policies into operational controls without creating barriers to innovation",
+      "url": "https://www.meetup.com/kong-mexico-city/events/317835380/",
+      "sources": [
+        {
+          "platform": "meetup",
+          "url": "https://www.meetup.com/kong-mexico-city/events/317835380/",
+          "label": "Ver en Meetup"
+        }
+      ],
+      "location": "Online event,",
+      "online": true,
+      "organizer": "Kong Mexico City",
+      "dtstart": "2027-01-28T10:00:00-06:00",
+      "dtend": "2027-01-28T11:00:00-06:00",
+      "tags": [
+        "ai",
+        "data",
+        "frontend",
+        "security"
+      ],
+      "source": "https://www.meetup.com/kong-mexico-city/events/ical",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "",
+      "hash_key": "ai is reaching production faster than th_2027-01-28T16:00:00+00:00"
+    },
+    {
       "title": "Rust-AICollective|Sparks: Trust, But Verify (w/ The AI Collective)|Online",
       "description": "Get up-to-date information at: https://luma.com/sparks-trust-but-verify\n\nHosted by The AI Collective, Stephen Ghigliotty & Mark Harrison",
       "url": "https://luma.com/sparks-trust-but-verify",
@@ -4391,7 +4394,7 @@
     },
     {
       "title": "México City AI, Machine Learning and Computer Vision Meetup|Feb 10 - Physical AI Meetup: Robot Brains and Models|Online",
-      "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models.\n\n**Date, Time and Location**\n\nFeb 10, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)**\n\n**Robotic World Models: Cloud Versus On-Edge**\n\nCloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar.\n\n*About the Speaker*\n\nJoyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics.\n\n**Faster Physical AI Development with CoreWeave**\n\nRobot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next.\n\n*About the Speaker*\n\n[Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024.\n\n**Better Lucky than Good: How to Plan Robot Data Collection for Imitation Learning Before the First Demo**\n\nRobot algorithms used to be built by teams of specialists engineering each module. Now, with imitation learning, one developer can teach a robot a skill from demonstrations, making training data the new currency in robotics. But data is expensive: DROID took 50 people a year to collect.\n\nSo which scenes should you collect? Using a low-cost SO-101 arm and Voxel51, I'll show how the right data turns a failing policy into a working one. Then I'll share a surprising result: across simulated and real robot tasks, random scene selection outperforms most structured collection strategies.\n\nI'll explain why with three simple diagnostics you can compute before recording a single demonstration, and show two stochastic modifications that let structured strategies match or beat random at the same budget.\n\n*About the Speaker*\n\n[Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specializing in low-cost ML for Physical AI. Previously, he was the Perception Lead at Agility Robotics and an assistant research scientist at the University of Michigan conducting research at the intersection of computer vision, control, and robot learning.",
+      "description": "México City AI, Machine Learning and Computer Vision Meetup\nJoin us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models.\n\n**Date, Time and Location**\n\nFeb 10, 2027\n9:00 AM - 11:00 AM PST\nOnline. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-robot-brains-and-models-february-10-2027)**\n\n**Robotic World Models: Cloud Versus On-Edge**\n\nCloud-hosted robotic world models can draw on substantial compute, while on-edge models promise local, low-latency inference; choosing between them depends on the reliability of their predictions. We examine this question through a from-scratch, gradient-verified reproduction of the proprioceptive Robotic World Model for ANYmal D, using recorded robot trajectories and CPU resources. Autoregressive training reproduces the model's long-horizon advantage over teacher forcing, while ensemble disagreement tracks the ordering of prediction errors but substantially underestimates their magnitude. On the released checkpoint's training episodes, disagreement is 33.4 times smaller than realized error at the method's 100-step rollout horizon, making it a useful ranking signal but not a calibrated error bar.\n\n*About the Speaker*\n\nJoyjeet Singh is an independent researcher in physics-informed machine learning and the sole author of three arXiv preprints on implicit-reasoning models, world-model reproducibility, and the planning objectives used over learned latent dynamics.\n\n**Faster Physical AI Development with CoreWeave**\n\nRobot brains are getting bigger. Vision language action models, world models and foundation policies all demand large training runs, fast experimentation and serving that keeps up with real robots. In this session, Narendra Kumar Vadapalli, Senior Specialist Field Engineer at CoreWeave, walks through how physical AI teams are building the infrastructure behind these models today. Drawing on his work helping customers design and scale AI platforms on Kubernetes, he will cover how teams organize multimodal training data, run distributed training and simulation side by side, and move models from experiment to deployment without rebuilding their stack each time. Attendees will leave with practical patterns for scaling robot learning workloads and a look at what is coming next.\n\n*About the Speaker*\n\n[Narendra Kumar Vadapalli](https://www.linkedin.com/in/narenandu/) is a Senior Specialist Field Engineer at CoreWeave, where he has helped customers design and scale AI infrastructure since 2024.\n\n**Better Lucky than Good: How to Plan Robot Data Collection for Imitation Learning Before the First Demo**\n\nRobot algorithms used to be built by teams of specialists engineering each module. Now, with imitation learning, one developer can teach a robot a skill from demonstrations, making training data the new currency in robotics. But data is expensive: DROID took 50 people a year to collect.\n\nSo which scenes should you collect? Using a low-cost SO-101 arm and Voxel51, I'll show how the right data turns a failing policy into a working one. Then I'll share a surprising result: across simulated and real robot tasks, random scene selection outperforms most structured collection strategies.\n\nI'll explain why with three simple diagnostics you can compute before recording a single demonstration, and show two stochastic modifications that let structured strategies match or beat random at the same budget.\n\n*About the Speaker*\n\n[Brent Griffin](https://www.linkedin.com/in/brent-griffin-0b6325b5/) is a Principal Machine Learning Scientist at Voxel51 specializing in low-cost ML for Physical AI. Previously, he was the Perception Lead at Agility Robotics and an assistant research scientist at the University of Michigan conducting research at the intersection of computer vision, control, and robot learning.\n\n**Building Physical AI: From Computer Vision to Embodied Intelligence**\n\nBuilding Physical AI requires bridging perception, reasoning and action in real time. This session explores how computer vision, multimodal sensor fusion, reinforcement learning and Vision-Language-Action (VLA) models integrate with robotic planning and control. Drawing on real-world engineering experience, we will examine inference latency, model generalization and the trade-offs between compute capacity (TOPS), power consumption and real-time performance on NVIDIA Jetson platforms. Attendees will gain practical insights into architecting scalable, reliable robotic systems for industrial autonomy.\n\nAbout the Speaker\n\n[Pankaj Gopi ](https://www.linkedin.com/in/pankajgopi/)is a Global Robotics - AI Leader , specializing in Physical AI, embodied intelligence and enterprise-scale industrial automation. His experience spans the delivery of $11 million automation projects, automotive R&D, warehouse automation, computer vision and strategic technology partnerships, with a vision to accelerate the Lights-Out Decade through autonomous factories and intelligent supply chains. A recipient of the Indian Achievers’ Award and CII MILCA Awards, he holds a Master of Science in Robotics from Northeastern University, Boston.",
       "url": "https://www.meetup.com/mexico-city-ai-machine-learning-and-computer-vision-meetup/events/317518805/",
       "sources": [
         {
@@ -4835,7 +4838,7 @@
       "dtstart": null,
       "dtend": null,
       "tags": [],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
