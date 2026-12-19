@@ -2633,11 +2633,8 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/hikeAL_MXTW\n\
  nAddress:\nCheck event page for more details.\n\nHosted by Mexico Tech Wee
  k & Gus Alvarez Moreno
 LOCATION:State of Mexico\, State of Mexico\, Mexico
-X-CRONQUILES-ADDRESS:Avenida San Agustín\, Colonia Faja de Oro\, Santa Cl
- ara Coatitla\, Ecatepec de Morelos\, Atenco\, Estado de México\, 55130\, 
- México
-X-CRONQUILES-CITY:Ecatepec de Morelos
-X-CRONQUILES-CITY-CODE:ecatepecdemorelos
+X-CRONQUILES-ADDRESS:Zona Metropolitana del Valle de México\, Estado de M
+ éxico\, México
 X-CRONQUILES-COUNTRY:México
 X-CRONQUILES-COUNTRY-CODE:MX
 X-CRONQUILES-STATE:Estado de México
@@ -3930,9 +3927,9 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/lq1rnyo7\n\nAd
  éxico\nMexico\n\nHosted by Mexico Tech Week & 3 others
 LOCATION:Calz. Gral. Mariano Escobedo 726\, Polanco\, Anzures\, Miguel Hid
  algo\, 11590 Ciudad de México\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Torre Polanco\, 476\, Calzada General Mariano Escobed
- o\, Anzures\, Polanco\, Ciudad de México\, Miguel Hidalgo\, Ciudad de Mé
- xico\, 11590\, México
+X-CRONQUILES-ADDRESS:Warner Music Mexico City\, 32\, Calle Leibnitz\, Anzu
+ res\, Polanco\, Ciudad de México\, Miguel Hidalgo\, Ciudad de México\, 1
+ 1590\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -6152,9 +6149,9 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/64grz37k\n\nAd
  an Eduardo Vega Ortega & AWS Cloud Club UNAM
 LOCATION:Universidad Nacional Autónoma de México\, Ciudad de México\, M
  éxico
-X-CRONQUILES-ADDRESS:Universidad Nacional Autónoma de México\, Avenida d
- el IMAN\, Colonia Pedregal del Maurel\, Ciudad de México\, Coyoacán\, Ci
- udad Universitaria\, Ciudad de México\, 04720\, México
+X-CRONQUILES-ADDRESS:Universidad Nacional Autónoma de México\, Circuito 
+ Exterior\, Colonia Copilco El Alto\, Copilco\, Ciudad de México\, Coyoac
+ án\, Ciudad Universitaria\, Ciudad de México\, 04360\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -8157,16 +8154,6 @@ X-CRONQUILES-STATE:Jalisco
 X-CRONQUILES-STATE-CODE:MX-JAL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rust-AICollective|AI Barcelona Community Virtual Gathering 2027 (w
- / The AI Collective)|Online
-DTSTART:20270127T180000Z
-CATEGORIES:ai
-DESCRIPTION:Get up-to-date information at: https://luma.com/Barcelona_Comm
- unity_27\n\nHosted by The AI Collective & 4 others
-LOCATION:https://luma.com/event/evt-GMPJKjpY1TpmEiz
-X-CRONQUILES-ADDRESS:https://luma.com/event/evt-GMPJKjpY1TpmEiz
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kong Mexico City|AI is Reaching Production Faster than the Governa
  nce Around it|Online
 DTSTART:20270128T100000
@@ -8201,6 +8188,16 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/sparks-trust-b
  ut-verify\n\nHosted by The AI Collective & 3 others
 LOCATION:https://luma.com/event/evt-DiV4V5Ngx1o5TbN
 X-CRONQUILES-ADDRESS:https://luma.com/event/evt-DiV4V5Ngx1o5TbN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rust-AICollective|AI Barcelona Community Virtual Gathering 2027 (w
+ / The AI Collective)|Online
+DTSTART:20270209T180000Z
+CATEGORIES:ai
+DESCRIPTION:Get up-to-date information at: https://luma.com/Barcelona_Comm
+ unity_27\n\nHosted by The AI Collective & 4 others
+LOCATION:https://luma.com/event/evt-GMPJKjpY1TpmEiz
+X-CRONQUILES-ADDRESS:https://luma.com/event/evt-GMPJKjpY1TpmEiz
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:México City AI\, Machine Learning and Computer Vision Meetup|Feb 
