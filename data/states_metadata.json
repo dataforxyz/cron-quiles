@@ -3,8 +3,8 @@
     "code": "mexico",
     "name": "México",
     "slug": "mexico",
-    "event_count": 540,
-    "future_event_count": 23,
+    "event_count": 378,
+    "future_event_count": 22,
     "active_months": [
       "2023-02",
       "2023-03",
@@ -60,12 +60,10 @@
     "code": "MX-CMX",
     "name": "Ciudad de México",
     "slug": "mx-cmx",
-    "event_count": 324,
+    "event_count": 175,
     "future_event_count": 3,
     "active_months": [
-      "2024-09",
       "2024-10",
-      "2024-11",
       "2025-06",
       "2025-07",
       "2025-08",
@@ -91,22 +89,11 @@
     "emoji": "🌮"
   },
   {
-    "code": "MX-COL",
-    "name": "Colima",
-    "slug": "mx-col",
-    "event_count": 1,
-    "future_event_count": 0,
-    "active_months": [
-      "2026-04"
-    ],
-    "emoji": "🌵"
-  },
-  {
     "code": "MX-JAL",
     "name": "Jalisco",
     "slug": "mx-jal",
-    "event_count": 30,
-    "future_event_count": 1,
+    "event_count": 25,
+    "future_event_count": 0,
     "active_months": [
       "2025-09",
       "2025-10",
@@ -121,9 +108,7 @@
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11",
-      "2026-12",
-      "2027-01"
+      "2026-11"
     ],
     "emoji": "💻"
   },
@@ -131,7 +116,7 @@
     "code": "MX-MEX",
     "name": "México",
     "slug": "mx-mex",
-    "event_count": 2,
+    "event_count": 1,
     "future_event_count": 0,
     "active_months": [
       "2024-10"
@@ -142,10 +127,9 @@
     "code": "MX-NLE",
     "name": "Nuevo León",
     "slug": "mx-nle",
-    "event_count": 2,
+    "event_count": 1,
     "future_event_count": 0,
     "active_months": [
-      "2026-03",
       "2026-08"
     ],
     "emoji": "🏔️"
@@ -210,14 +194,13 @@
     "code": "MX-PUE",
     "name": "Puebla",
     "slug": "mx-pue",
-    "event_count": 17,
+    "event_count": 16,
     "future_event_count": 0,
     "active_months": [
       "2025-01",
       "2025-02",
       "2025-03",
       "2025-04",
-      "2025-05",
       "2025-06",
       "2025-07",
       "2025-08",
@@ -233,47 +216,12 @@
     "emoji": "🌋"
   },
   {
-    "code": "MX-ROO",
-    "name": "Quintana Roo",
-    "slug": "mx-roo",
-    "event_count": 1,
-    "future_event_count": 0,
-    "active_months": [
-      "2026-03"
-    ],
-    "emoji": "🌵"
-  },
-  {
-    "code": "MX-SON",
-    "name": "Sonora",
-    "slug": "mx-son",
-    "event_count": 1,
-    "future_event_count": 0,
-    "active_months": [
-      "2026-04"
-    ],
-    "emoji": "🌵"
-  },
-  {
-    "code": "MX-TAB",
-    "name": "Tabasco",
-    "slug": "mx-tab",
-    "event_count": 1,
-    "future_event_count": 0,
-    "active_months": [
-      "2026-04"
-    ],
-    "emoji": "🌵"
-  },
-  {
     "code": "MX-YUC",
     "name": "Yucatán",
     "slug": "mx-yuc",
-    "event_count": 2,
+    "event_count": 1,
     "future_event_count": 0,
-    "active_months": [
-      "2026-03"
-    ],
+    "active_months": [],
     "emoji": "🏖️"
   }
 ]
