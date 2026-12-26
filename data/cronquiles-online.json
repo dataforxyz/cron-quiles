@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T23:07:02.217074+00:00",
-  "total_events": 159,
+  "generated_at": "2026-12-26T05:51:14.809311+00:00",
+  "total_events": 161,
   "city": "Online",
   "communities": [
     {
@@ -86,11 +86,11 @@
     },
     {
       "name": "Sudo FCiencias",
-      "description": "Sudo FCiencias (UNAM Facultad de Ciencias). Eventos sobre bases de datos, programación y tech (Ciudad de México).",
+      "description": "Sudo FCiencias es una comunidad estudiantil de la Facultad de Ciencias de la UNAM. En Sudo buscamos acercar el conocimiento tecnológico a todxs sin importar el nivel que tengas. No somos expertxs, somos Sudo.",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/e17fbtoo",
+          "url": "https://luma.com/sudo_fciencias_2026",
           "label": "Luma"
         }
       ]
@@ -134,267 +134,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Rust-AICollective|SF GAI Meetup 2/9|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/fduy3TJ8t7xQYw06HEPU",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-02-10T03:00:00+00:00",
-      "dtend": "2023-02-10T05:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/fduy3TJ8t7xQYw06HEPU",
-      "hash_key": "sf gai meetup 2 9_2023-02-10T02:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF GAI Meetup 3/6|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/ZWZxvHkihKn7JOkHg9HK",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-03-07T02:30:00+00:00",
-      "dtend": "2023-03-07T05:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/ZWZxvHkihKn7JOkHg9HK",
-      "hash_key": "sf gai meetup 3 6_2023-03-07T02:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF GAI Meetup 3/13|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/UFH62eStseylh4HrNMI8",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-03-14T01:30:00+00:00",
-      "dtend": "2023-03-14T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/UFH62eStseylh4HrNMI8",
-      "hash_key": "sf gai meetup 3 13_2023-03-14T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF GAI Meetup 3/22|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/JbxFICGdJXG7Dyq4bWDp",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-03-23T01:30:00+00:00",
-      "dtend": "2023-03-23T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/JbxFICGdJXG7Dyq4bWDp",
-      "hash_key": "sf gai meetup 3 22_2023-03-23T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF GAI Summit 3/29|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/1F4eel3HqIgOA90tuAYF",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-03-30T01:30:00+00:00",
-      "dtend": "2023-03-30T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/1F4eel3HqIgOA90tuAYF",
-      "hash_key": "sf gai summit 3 29_2023-03-30T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF GAI Meetup 4/12|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/nQKICydAsKOIIeLwRlrB",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-04-13T01:30:00+00:00",
-      "dtend": "2023-04-13T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/nQKICydAsKOIIeLwRlrB",
-      "hash_key": "sf gai meetup 4 12_2023-04-13T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|Silicon Valley GAI Meetup 4/19|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/95vwcLJIrDHuw38dpPf4",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-04-20T01:30:00+00:00",
-      "dtend": "2023-04-20T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/95vwcLJIrDHuw38dpPf4",
-      "hash_key": "silicon valley gai meetup 4 19_2023-04-20T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|GAICo Meetup 5/3|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/5970i3bKnumiFfJ8sA4w",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-05-04T01:30:00+00:00",
-      "dtend": "2023-05-04T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/5970i3bKnumiFfJ8sA4w",
-      "hash_key": "gaico meetup 5 3_2023-05-04T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|SF #TechWeek AI in eCommerce Meetup 5/31|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/QRNMpghsgVNorMn7AbCd",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-06-01T01:30:00+00:00",
-      "dtend": "2023-06-01T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/QRNMpghsgVNorMn7AbCd",
-      "hash_key": "sf techweek ai in ecommerce meetup 5 31_2023-06-01T00:00:00+00:00"
-    },
     {
       "title": "Founder Friends Mexico|Everything is storytelling|Online",
       "description": "Get up-to-date information at: https://luma.com/everythingisstorytelling\n\nHosted by Hustle Fund",
@@ -479,35 +218,6 @@
       "hash_key": "selling the dream how to explain your aw_2023-08-29T16:00:00+00:00"
     },
     {
-      "title": "Rust-AICollective|AI Investors & Networking|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://www.eventbrite.com/e/ai-investors-networking-tickets-707083233987?aff=ebdsoporgprofile",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-09-11T23:00:00+00:00",
-      "dtend": "2023-09-12T01:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://www.eventbrite.com/e/ai-investors-networking-tickets-707083233987?aff=ebdsoporgprofile",
-      "hash_key": "ai investors networking_2023-09-11T22:00:00+00:00"
-    },
-    {
       "title": "Founder Friends Mexico|Understanding the Secondary Market in Venture|Online",
       "description": "Get up-to-date information at: https://luma.com/secondarymarket\n\nHosted by Hustle Fund",
       "url": "https://luma.com/secondarymarket",
@@ -535,35 +245,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-SjfBmp6y8g6CsAE",
       "hash_key": "understanding the secondary market in ve_2023-09-12T16:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|LLM x Law Hackathon #2 @Stanford|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://partiful.com/e/xlVcg6ApMYiun8yt4pTp",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-09-23T16:00:00+00:00",
-      "dtend": "2023-09-24T04:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://partiful.com/e/xlVcg6ApMYiun8yt4pTp",
-      "hash_key": "llm x law hackathon 2 stanford_2023-09-23T16:00:00+00:00"
     },
     {
       "title": "Founder Friends Mexico|Automate your lead gen (and earn more revenue!)|Online",
@@ -647,94 +328,6 @@
       "hash_key": "storytelling for startups_2023-10-03T16:00:00+00:00"
     },
     {
-      "title": "Rust-AICollective|TedAI Hackathon|Online",
-      "description": "Find more information on https://luma.com/genai-collective",
-      "url": "https://luma.com/genai-collective",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/genai-collective",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://www.ai-event.ted.com/hackathon",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-10-14T17:00:00+00:00",
-      "dtend": "2023-10-15T23:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://www.ai-event.ted.com/hackathon",
-      "hash_key": "tedai hackathon_2023-10-14T16:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🧠 GenAI Collective x OctoML 🐙 Builder's Roundtable: Domain Aware LLMs|Online",
-      "description": "Get up-to-date information at: https://luma.com/roundtable-10-26\n\nHosted by The AI Collective & OctoAI",
-      "url": "https://luma.com/roundtable-10-26",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/roundtable-10-26",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-aDp3qqDCBoYt9mn",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-10-26T18:00:00+00:00",
-      "dtend": "2023-10-26T19:00:00+00:00",
-      "tags": [
-        "ai",
-        "frontend"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-aDp3qqDCBoYt9mn",
-      "hash_key": "genai collective x octoml builder s roun_2023-10-26T18:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🧠 GenAI Collective 🧠 Virtual Friendsgiving! 🦃|Online",
-      "description": "Get up-to-date information at: https://luma.com/11-21\n\nHosted by The AI Collective & 4 others",
-      "url": "https://luma.com/11-21",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/11-21",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-YDkpPkYuPBXIpCH",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2023-11-21T19:00:00+00:00",
-      "dtend": "2023-11-21T20:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-YDkpPkYuPBXIpCH",
-      "hash_key": "genai collective virtual friendsgiving_2023-11-21T18:00:00+00:00"
-    },
-    {
       "title": "Founder Friends Mexico|Testing|Online",
       "description": "Get up-to-date information at: https://luma.com/vyftgrfp\n\nHosted by Hustle Fund",
       "url": "https://luma.com/vyftgrfp",
@@ -762,91 +355,6 @@
       "hash_key": "testing_2024-02-07T00:00:00+00:00"
     },
     {
-      "title": "Rust-AICollective|🧠 GenAI Collective 🧠  Community Town Hall 🏛️|Online",
-      "description": "Get up-to-date information at: https://luma.com/2-22\n\nHosted by The AI Collective & 7 others",
-      "url": "https://luma.com/2-22",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/2-22",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-lL0WgU68uQsc3nv",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2024-02-23T02:00:00+00:00",
-      "dtend": "2024-02-23T03:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-lL0WgU68uQsc3nv",
-      "hash_key": "genai collective community town hall_2024-02-23T02:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🧠 GenAI Collective 🧠  Community Town Hall 🏛️|Online",
-      "description": "Get up-to-date information at: https://luma.com/4-24\n\nHosted by The AI Collective & 3 others",
-      "url": "https://luma.com/4-24",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/4-24",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-k2eD6VPeC0cHy5B",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2024-04-25T01:00:00+00:00",
-      "dtend": "2024-04-25T02:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-k2eD6VPeC0cHy5B",
-      "hash_key": "genai collective community town hall_2024-04-25T00:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|M8l Event 2|México|",
-      "description": "Get up-to-date information at: https://luma.com/9reeuyax\n\nAddress:\n\n\nHosted by Mexico Tech Week",
-      "url": "https://luma.com/9reeuyax",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/9reeuyax",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "hosted by mexico tech week",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-05-01T08:10:00+00:00",
-      "dtend": "2024-05-01T09:10:00+00:00",
-      "tags": [],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "hosted by mexico tech week",
-      "hash_key": "m8l event 2_2024-05-01T08:00:00+00:00"
-    },
-    {
       "title": "Founder Friends Mexico|Scaling Sales Beyond the Founder|Online",
       "description": "Get up-to-date information at: https://luma.com/r0nbpfhv\n\nHosted by Hustle Fund, Pat Reyes & Elizabeth Yin",
       "url": "https://luma.com/r0nbpfhv",
@@ -872,64 +380,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-vbiSPvRJkL1Jiip",
       "hash_key": "scaling sales beyond the founder_2024-06-17T16:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🧠 GenAI Collective x OctoAI 🐙 All About Fine-Tuning LLMs|Online",
-      "description": "Get up-to-date information at: https://luma.com/roundtable-6-25\n\nHosted by The AI Collective, OctoAI & Naomi Chetrit Band",
-      "url": "https://luma.com/roundtable-6-25",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/roundtable-6-25",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-PnNrccCrDJx3C2W",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2024-06-25T18:00:00+00:00",
-      "dtend": "2024-06-25T19:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-PnNrccCrDJx3C2W",
-      "hash_key": "genai collective x octoai all about fine_2024-06-25T18:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🧠 The GenAI Collective 🧠 Office Hours 👨‍🏫|Online",
-      "description": "Get up-to-date information at: https://luma.com/0n3ukaid\n\nHosted by The AI Collective, Mihir Somaiya & Naomi Chetrit Band",
-      "url": "https://luma.com/0n3ukaid",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/0n3ukaid",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-BAYYJfemJabkiKB",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2024-07-18T21:00:00+00:00",
-      "dtend": "2024-07-18T22:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-BAYYJfemJabkiKB",
-      "hash_key": "the genai collective office hours_2024-07-18T20:00:00+00:00"
     },
     {
       "title": "Founder Friends Mexico|Early-Stage Startup Funding: Business Strategies and Legal Essentials|Online",
@@ -1157,264 +607,6 @@
       "hash_key": "sesin 5 cmo hacer tu demo_2024-10-11T00:00:00+00:00"
     },
     {
-      "title": "Mexico Tech Week|Michelin Star Culinary Tour ✴✴✴ CDMX|México|",
-      "description": "Get up-to-date information at: https://luma.com/ux91ykez\n\nAddress:\n\n\nHosted by Mexico Tech Week & Hi Ventures",
-      "url": "https://luma.com/ux91ykez",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/ux91ykez",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "hosted by mexico tech week & hi ventures",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-22T15:00:00+00:00",
-      "dtend": "2024-10-23T04:00:00+00:00",
-      "tags": [
-        "frontend"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "hosted by mexico tech week & hi ventures",
-      "hash_key": "michelin star culinary tour cdmx_2024-10-22T14:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|AI for Devs|Online",
-      "description": "Get up-to-date information at: https://luma.com/soyhenry\n\nHosted by Mexico Tech Week & Julieta",
-      "url": "https://luma.com/soyhenry",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/soyhenry",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-tPsCHgtWHxx5GsJ",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-23T00:00:00+00:00",
-      "dtend": "2024-10-23T01:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-tPsCHgtWHxx5GsJ",
-      "hash_key": "ai for devs_2024-10-23T00:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|The AORA Model: How Startups can use Social Impact as a  Competitive Advantage|Online",
-      "description": "Get up-to-date information at: https://luma.com/n81oj29u\n\nHosted by Mexico Tech Week & Luciano Moya",
-      "url": "https://luma.com/n81oj29u",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/n81oj29u",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-JyNlPZhKKSXkkXG",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-23T00:00:00+00:00",
-      "dtend": "2024-10-23T01:00:00+00:00",
-      "tags": [],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-JyNlPZhKKSXkkXG",
-      "hash_key": "the aora model how startups can use soci_2024-10-23T00:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|🌞Community Day powered by Milia⚡#MexicoTechWeek|Online",
-      "description": "Get up-to-date information at: https://luma.com/b1z4i3en\n\nHosted by Mexico Tech Week & Guillermo Vizcaino",
-      "url": "https://luma.com/b1z4i3en",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/b1z4i3en",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-gpAIOkVpeUyDNIZ",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-23T17:00:00+00:00",
-      "dtend": "2024-10-23T18:30:00+00:00",
-      "tags": [
-        "ai",
-        "frontend"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-gpAIOkVpeUyDNIZ",
-      "hash_key": "community day powered by milia mexicotec_2024-10-23T16:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|Online Speed Networking by Milia⚡️#MexicoTechWeek|Online",
-      "description": "Get up-to-date information at: https://luma.com/ry8nt8ii\n\nHosted by Mexico Tech Week & Guillermo Vizcaino",
-      "url": "https://luma.com/ry8nt8ii",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/ry8nt8ii",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-mRO6US6iBsyPg8p",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-23T18:00:00+00:00",
-      "dtend": "2024-10-23T18:30:00+00:00",
-      "tags": [
-        "ai",
-        "frontend"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-mRO6US6iBsyPg8p",
-      "hash_key": "online speed networking by milia mexicot_2024-10-23T18:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|Generative AI: Arquitectura, Funcionamiento y Aplicaciones en la Nube|Online",
-      "description": "Get up-to-date information at: https://luma.com/nbegq0w4\n\nHosted by Mexico Tech Week, Craftech & Jesus Liernur",
-      "url": "https://luma.com/nbegq0w4",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/nbegq0w4",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-r02QQbE0hAcpo3X",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-24T17:00:00+00:00",
-      "dtend": "2024-10-24T18:00:00+00:00",
-      "tags": [
-        "ai",
-        "frontend"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-r02QQbE0hAcpo3X",
-      "hash_key": "generative ai arquitectura funcionamient_2024-10-24T16:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|\"Corporativos, Academia e Inversión para Mexico como el Hub Tecnológico de Latinoamérica\"|México|",
-      "description": "Get up-to-date information at: https://luma.com/qbmnn3zn\n\nAddress:\n\n\nHosted by Mexico Tech Week & Andrea Rodriguez",
-      "url": "https://luma.com/qbmnn3zn",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/qbmnn3zn",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "hosted by mexico tech week & andrea rodriguez",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-24T18:00:00+00:00",
-      "dtend": "2024-10-24T20:00:00+00:00",
-      "tags": [],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "hosted by mexico tech week & andrea rodriguez",
-      "hash_key": "corporativos academia e inversin para me_2024-10-24T18:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|Mexico Venture Capital Report: An Overview for 2024|Online",
-      "description": "Get up-to-date information at: https://luma.com/8h9xrdh8\n\nHosted by ILB Media, Mexico Tech Week & Startuplinks Community",
-      "url": "https://luma.com/8h9xrdh8",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/8h9xrdh8",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-PrP4i8wg2oKljAl",
-      "online": true,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-25T16:00:00+00:00",
-      "dtend": "2024-10-25T17:00:00+00:00",
-      "tags": [
-        "backend"
-      ],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-PrP4i8wg2oKljAl",
-      "hash_key": "mexico venture capital report an overvie_2024-10-25T16:00:00+00:00"
-    },
-    {
-      "title": "Mexico Tech Week|Disconnect to connect con Tally|México|",
-      "description": "Get up-to-date information at: https://luma.com/lq8qr9ji\n\nAddress:\n\n\nHosted by Mexico Tech Week & Carlos Dávila",
-      "url": "https://luma.com/lq8qr9ji",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/lq8qr9ji",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "hosted by mexico tech week & carlos dávila",
-      "online": false,
-      "organizer": "Mexico Tech Week",
-      "dtstart": "2024-10-26T14:00:00+00:00",
-      "dtend": "2024-10-26T18:30:00+00:00",
-      "tags": [],
-      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
-      "country": "México",
-      "country_code": "MX",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "hosted by mexico tech week & carlos dávila",
-      "hash_key": "disconnect to connect con tally_2024-10-26T14:00:00+00:00"
-    },
-    {
       "title": "AI/IA CDMX|Building the Right Product: Lessons from an AI Startup Founder|Online",
       "description": "Find more information on https://luma.com/ai-cdmx",
       "url": "https://luma.com/ai-cdmx",
@@ -1528,35 +720,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-cvMmP8ARx0lFqul",
       "hash_key": "frutero explora x dabl club captulo 1 5 _2024-12-28T16:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|ONLINE! 🧠 GenAI Collective 🧠 AI Tools & Hacks! 🤖|Online",
-      "description": "Get up-to-date information at: https://luma.com/tools\n\nHosted by The AI Collective & 4 others",
-      "url": "https://luma.com/tools",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/tools",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-ym2AbkiWvE726p8",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2025-01-16T01:00:00+00:00",
-      "dtend": "2025-01-16T02:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-ym2AbkiWvE726p8",
-      "hash_key": "online genai collective ai tools hacks_2025-01-16T00:00:00+00:00"
     },
     {
       "title": "Frutero Club|Rancho staking y Obol en la casa de Frutero Club|Online",
@@ -1980,17 +1143,17 @@
       "hash_key": "frutero talk 011 vali la pena no ir a et_2025-04-08T22:00:00+00:00"
     },
     {
-      "title": "Founder Friends Mexico|Miami: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/5lge3xpl\n\nHosted by Hustle Fund",
-      "url": "https://luma.com/5lge3xpl",
+      "title": "Founder Friends Mexico|DC: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/bzs5xfd3\n\nHosted by Hustle Fund",
+      "url": "https://luma.com/bzs5xfd3",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/5lge3xpl",
+          "url": "https://luma.com/bzs5xfd3",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-ENIluEGEp0Z68wh",
+      "location": "https://luma.com/event/evt-nGBjHQD3BtaqYCv",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": "2025-04-15T17:30:00+00:00",
@@ -2005,8 +1168,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-ENIluEGEp0Z68wh",
-      "hash_key": "miami claim your 30 day angel squad gues_2025-04-15T16:00:00+00:00"
+      "address": "https://luma.com/event/evt-nGBjHQD3BtaqYCv",
+      "hash_key": "dc claim your 30 day angel squad guest p_2025-04-15T16:00:00+00:00"
     },
     {
       "title": "Founder Friends Mexico|Los Angeles: Claim your 30 day Angel Squad Guest Pass|Online",
@@ -2038,17 +1201,17 @@
       "hash_key": "los angeles claim your 30 day angel squa_2025-04-15T16:00:00+00:00"
     },
     {
-      "title": "Founder Friends Mexico|DC: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/bzs5xfd3\n\nHosted by Hustle Fund",
-      "url": "https://luma.com/bzs5xfd3",
+      "title": "Founder Friends Mexico|Miami: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/5lge3xpl\n\nHosted by Hustle Fund",
+      "url": "https://luma.com/5lge3xpl",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/bzs5xfd3",
+          "url": "https://luma.com/5lge3xpl",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-nGBjHQD3BtaqYCv",
+      "location": "https://luma.com/event/evt-ENIluEGEp0Z68wh",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": "2025-04-15T17:30:00+00:00",
@@ -2063,8 +1226,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-nGBjHQD3BtaqYCv",
-      "hash_key": "dc claim your 30 day angel squad guest p_2025-04-15T16:00:00+00:00"
+      "address": "https://luma.com/event/evt-ENIluEGEp0Z68wh",
+      "hash_key": "miami claim your 30 day angel squad gues_2025-04-15T16:00:00+00:00"
     },
     {
       "title": "Frutero Club|Frutero Talk #012 - Mantle Network en Latam|Online",
@@ -2094,17 +1257,17 @@
       "hash_key": "frutero talk 012 mantle network en latam_2025-04-15T22:00:00+00:00"
     },
     {
-      "title": "Founder Friends Mexico|Nashville: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/rvsmtv11\n\nHosted by Hustle Fund",
-      "url": "https://luma.com/rvsmtv11",
+      "title": "Founder Friends Mexico|Toronto: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/688vnl5n\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/688vnl5n",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/rvsmtv11",
+          "url": "https://luma.com/688vnl5n",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-Swr4Skt7ZMAhiPK",
+      "location": "https://luma.com/event/evt-4p0qcU7yuzMcRPG",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": "2025-04-22T15:30:00+00:00",
@@ -2119,8 +1282,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-Swr4Skt7ZMAhiPK",
-      "hash_key": "nashville claim your 30 day angel squad _2025-04-22T14:00:00+00:00"
+      "address": "https://luma.com/event/evt-4p0qcU7yuzMcRPG",
+      "hash_key": "toronto claim your 30 day angel squad gu_2025-04-22T14:00:00+00:00"
     },
     {
       "title": "Founder Friends Mexico|Austin: Claim your 30 day Angel Squad Guest Pass|Online",
@@ -2152,17 +1315,17 @@
       "hash_key": "austin claim your 30 day angel squad gue_2025-04-22T14:00:00+00:00"
     },
     {
-      "title": "Founder Friends Mexico|Toronto: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/688vnl5n\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/688vnl5n",
+      "title": "Founder Friends Mexico|Nashville: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/rvsmtv11\n\nHosted by Hustle Fund",
+      "url": "https://luma.com/rvsmtv11",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/688vnl5n",
+          "url": "https://luma.com/rvsmtv11",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-4p0qcU7yuzMcRPG",
+      "location": "https://luma.com/event/evt-Swr4Skt7ZMAhiPK",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": "2025-04-22T15:30:00+00:00",
@@ -2177,8 +1340,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-4p0qcU7yuzMcRPG",
-      "hash_key": "toronto claim your 30 day angel squad gu_2025-04-22T14:00:00+00:00"
+      "address": "https://luma.com/event/evt-Swr4Skt7ZMAhiPK",
+      "hash_key": "nashville claim your 30 day angel squad _2025-04-22T14:00:00+00:00"
     },
     {
       "title": "Frutero Club|Frutero Talk #013 - ¿Qué es Ledger Leaders Week? con Isaac López|Online",
@@ -2235,64 +1398,6 @@
       "hash_key": "venture bites the 1 mistake eric bahn se_2025-04-24T16:00:00+00:00"
     },
     {
-      "title": "Rust-AICollective|AI Fireside Chat 🧠 GenAI Collective x Brett Berhoff 🧠|Online",
-      "description": "Get up-to-date information at: https://luma.com/AIfireside\n\nHosted by The AI Collective & ⚡️BRETT BERHOFF⚡️",
-      "url": "https://luma.com/AIfireside",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/AIfireside",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-9BZaij9bfy1TBnw",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2025-05-07T17:00:00+00:00",
-      "dtend": "2025-05-07T18:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-9BZaij9bfy1TBnw",
-      "hash_key": "ai fireside chat genai collective x bret_2025-05-07T16:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|AI Collective Worldwide Launch Party 🚀|Online",
-      "description": "Get up-to-date information at: https://luma.com/aic-global\n\nHosted by The AI Collective & 8 others",
-      "url": "https://luma.com/aic-global",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/aic-global",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-yUFvH8opGCUohJL",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2025-06-05T17:00:00+00:00",
-      "dtend": "2025-06-05T18:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-yUFvH8opGCUohJL",
-      "hash_key": "ai collective worldwide launch party_2025-06-05T16:00:00+00:00"
-    },
-    {
       "title": "Frutero Club|Sesión 3 - Uniswap Lab con Frutero Club|Online",
       "description": "Get up-to-date information at: https://luma.com/9bcp2hpm\n\nHosted by René Hernández & 3 others",
       "url": "https://luma.com/9bcp2hpm",
@@ -2318,35 +1423,6 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-4FtP8DvJ24YwAEK",
       "hash_key": "sesin 3 uniswap lab con frutero club_2025-06-20T00:00:00+00:00"
-    },
-    {
-      "title": "Rust-AICollective|🎉🚀AI Collective New Chapter Q+A❤️🔥|Online",
-      "description": "Get up-to-date information at: https://luma.com/new_chapter\n\nHosted by The AI Collective",
-      "url": "https://luma.com/new_chapter",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/new_chapter",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-MbdfM0oOQ2tw1v2",
-      "online": true,
-      "organizer": "Rust-AICollective",
-      "dtstart": "2025-06-20T16:00:00+00:00",
-      "dtend": "2025-06-20T17:00:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/rust-ios-ai",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-MbdfM0oOQ2tw1v2",
-      "hash_key": "ai collective new chapter q a_2025-06-20T16:00:00+00:00"
     },
     {
       "title": "Frutero Club|vibe coding para el hackatón de @Bitso|Online",
@@ -2839,7 +1915,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3004,7 +2080,7 @@
         "devops",
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3688,7 +2764,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3744,7 +2820,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3773,7 +2849,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3782,6 +2858,643 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-vKCl8r9oNYPPPgR",
       "hash_key": "acelera tu carrera con ibm skillsbuild y_2026-10-23T22:00:00+00:00"
+    },
+    {
+      "title": "Mexico Tech Week|THE NEXT BIG THING: MITOS & DRAGONES|México|",
+      "description": "Get up-to-date information at: https://luma.com/mxtw-fa4fcac2\n\nAddress:\nAv. P.º de la Reforma 26, Torre Cuarzo, CDMX\n\nHosted by Mexico Tech Week, Ruben Frattini & Ruben Frattini",
+      "url": "https://luma.com/mxtw-fa4fcac2",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/mxtw-fa4fcac2",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "Av. P.º de la Reforma 26, Torre Cuarzo, CDMX",
+      "online": false,
+      "organizer": "Mexico Tech Week",
+      "dtstart": "2026-10-29T14:30:00+00:00",
+      "dtend": "2026-10-29T19:00:00+00:00",
+      "tags": [],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
+      "country": "México",
+      "country_code": "MX",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "Av. P.º de la Reforma 26, Torre Cuarzo, CDMX",
+      "hash_key": "the next big thing mitos dragones_2026-10-29T14:00:00+00:00"
+    },
+    {
+      "title": "Mexico Tech Week|Foro de Innovación Abierta|México|Estado de México",
+      "description": "Get up-to-date information at: https://luma.com/mxtw-0959115c\n\nAddress:\nAv. Lago de Guadalupe Km. 3.5, Col. Margarita Maza de Juárez, C.P. 52926, Ciudad López Mateos (Atizapán de Zaragoza), Estado de México\n\nHosted by Mexico Tech Week, Juan Esteban & Gabo Charles",
+      "url": "https://luma.com/mxtw-0959115c",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/mxtw-0959115c",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "Av. Lago de Guadalupe Km. 3.5, Col. Margarita Maza de Juárez, C.P. 52926, Ciudad López Mateos (Atizapán de Zaragoza), Estado de México",
+      "online": false,
+      "organizer": "Mexico Tech Week",
+      "dtstart": "2026-10-29T15:00:00+00:00",
+      "dtend": "2026-10-29T19:30:00+00:00",
+      "tags": [],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
+      "country": "México",
+      "country_code": "MX",
+      "state": "Estado de México",
+      "state_code": "",
+      "city": "Ciudad López Mateos",
+      "city_code": "ciudadlopezmateos",
+      "address": "Privada Estado De México, Ciudad López Mateos, Atizapán de Zaragoza, Estado de México, 52900, México",
+      "hash_key": "foro de innovacin abierta_2026-10-29T14:00:00+00:00"
+    },
+    {
+      "title": "Mexico Tech Week|💥 StartHaus Day Pass! (Online)|Online",
+      "description": "Get up-to-date information at: https://luma.com/mxtw-2d6294b0\n\nHosted by Mexico Tech Week & 3 others",
+      "url": "https://luma.com/mxtw-2d6294b0",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/mxtw-2d6294b0",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-zCqEsSrBcNt6c8R",
+      "online": true,
+      "organizer": "Mexico Tech Week",
+      "dtstart": "2026-10-31T17:00:00+00:00",
+      "dtend": "2026-10-31T19:00:00+00:00",
+      "tags": [],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-zCqEsSrBcNt6c8R",
+      "hash_key": "starthaus day pass online_2026-10-31T16:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Together: Master Mentor Programme (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-5\n\nHosted by The AI Collective",
+      "url": "https://luma.com/aic-du-11-5",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-5",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-UScN9TtaoEvRwK3",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-06T11:00:00+00:00",
+      "dtend": "2026-11-06T12:00:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-UScN9TtaoEvRwK3",
+      "hash_key": "building together master mentor programm_2026-11-06T10:00:00+00:00"
+    },
+    {
+      "title": "Mexico Tech Week|THE PSYCLE SYSTEM: 2-DAY ONLINE WORKSHOP|Online",
+      "description": "Get up-to-date information at: https://luma.com/mxtw-70c6b01c\n\nHosted by Mexico Tech Week & Frida Ayala",
+      "url": "https://luma.com/mxtw-70c6b01c",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/mxtw-70c6b01c",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-H8Txqn36tqf0bmM",
+      "online": true,
+      "organizer": "Mexico Tech Week",
+      "dtstart": "2026-11-08T18:00:00+00:00",
+      "dtend": "2026-11-08T19:30:00+00:00",
+      "tags": [],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-jWh40NRx2vB56Tu",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-H8Txqn36tqf0bmM",
+      "hash_key": "the psycle system 2 day online workshop_2026-11-08T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI Roundtable #29: Work Rewritten: AI, Jobs, Opportunity, and Impact (w/ The AI Collective KC & Voyage Consulting)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-kc-roundtable29\n\nHosted by The AI Collective & 4 others",
+      "url": "https://luma.com/aic-kc-roundtable29",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-kc-roundtable29",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-VpQxGO9M0yYQaCK",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-09T18:00:00+00:00",
+      "dtend": "2026-11-09T19:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-VpQxGO9M0yYQaCK",
+      "hash_key": "ai roundtable 29 work rewritten ai jobs _2026-11-09T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Together: Share Your Work, Find Your People (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-4\n\nHosted by The AI Collective",
+      "url": "https://luma.com/aic-du-11-4",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-4",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-vhCjwyfSfOgFRQP",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-11T15:00:00+00:00",
+      "dtend": "2026-11-11T16:00:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-vhCjwyfSfOgFRQP",
+      "hash_key": "building together share your work find y_2026-11-11T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI Collective Detroit x Codalio : Building apps with Codalio|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-de-11-11\n\nHosted by The AI Collective & 9 others",
+      "url": "https://luma.com/aic-de-11-11",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-de-11-11",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-5RAbNSf2zNssESZ",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-11T23:30:00+00:00",
+      "dtend": "2026-11-12T00:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-5RAbNSf2zNssESZ",
+      "hash_key": "ai collective detroit x codalio building_2026-11-11T22:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Put AI to Work with ChatGPT Dots|Online",
+      "description": "Get up-to-date information at: https://luma.com/e9q4tcbr\n\nHosted by Bill Raymond & 3 others",
+      "url": "https://luma.com/e9q4tcbr",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/e9q4tcbr",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-fvlLOXjYocCJY49",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-12T02:00:00+00:00",
+      "dtend": "2026-11-12T03:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-fvlLOXjYocCJY49",
+      "hash_key": "put ai to work with chatgpt dots_2026-11-12T02:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Build an AI Search Agent in Claude Cowork, No Code (Free Live Lesson)|Online",
+      "description": "Get up-to-date information at: https://luma.com/9lqxm8i0\n\nHosted by Anna, The AI Collective & AJ Green",
+      "url": "https://luma.com/9lqxm8i0",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/9lqxm8i0",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-wTYo2LTwam9A61L",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-12T15:00:00+00:00",
+      "dtend": "2026-11-12T15:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-wTYo2LTwam9A61L",
+      "hash_key": "build an ai search agent in claude cowor_2026-11-12T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Lunch & Hack: The Browser Is Becoming an AI Runtime (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-gl-11-12\n\nHosted by The AI Collective & Adelina Martiniuc",
+      "url": "https://luma.com/aic-gl-11-12",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-gl-11-12",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-wCBOSEv9Wur0ZMC",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-12T19:00:00+00:00",
+      "dtend": "2026-11-12T20:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-wCBOSEv9Wur0ZMC",
+      "hash_key": "lunch hack the browser is becoming an ai_2026-11-12T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Trust Together: Global AI Governance Dialogue Series (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-13\n\nHosted by The AI Collective & AI Governance Corridor",
+      "url": "https://luma.com/aic-du-11-13",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-13",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-I6po9LtHptnGWy8",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-13T15:00:00+00:00",
+      "dtend": "2026-11-13T17:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-I6po9LtHptnGWy8",
+      "hash_key": "building trust together global ai govern_2026-11-13T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI & Beyond - Navigating Opportunities in an AI-Driven World (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-sw-ws-series-2\n\nHosted by The AI Collective, Neelima Misra & Nithya Narayanan",
+      "url": "https://luma.com/aic-sw-ws-series-2",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-sw-ws-series-2",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-AObtrZzp5pBxvqV",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-16T16:00:00+00:00",
+      "dtend": "2026-11-16T17:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-AObtrZzp5pBxvqV",
+      "hash_key": "ai beyond navigating opportunities in an_2026-11-16T16:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|PROMPT: New York|Online",
+      "description": "Get up-to-date information at: https://luma.com/d49b833j\n\nHosted by Emrah Kurtulmus & CT Turanli",
+      "url": "https://luma.com/d49b833j",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/d49b833j",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-SPw2EENLbIPAMB1",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-16T19:00:00+00:00",
+      "dtend": "2026-11-17T23:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-SPw2EENLbIPAMB1",
+      "hash_key": "prompt new york_2026-11-16T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Trust Together: The AI Governance Dialogue (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-17\n\nHosted by The AI Collective & AI Governance Corridor",
+      "url": "https://luma.com/aic-du-11-17",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-17",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-SLnRxJaSc3APfiT",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-17T15:00:00+00:00",
+      "dtend": "2026-11-17T17:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-SLnRxJaSc3APfiT",
+      "hash_key": "building trust together the ai governanc_2026-11-17T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI Collective Connect: Madrid × Barcelona (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/AICollective_Madrid_Barcelona\n\nHosted by The AI Collective & 7 others",
+      "url": "https://luma.com/AICollective_Madrid_Barcelona",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/AICollective_Madrid_Barcelona",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-6YqNoKFO4uJK5W0",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-18T18:00:00+00:00",
+      "dtend": "2026-11-18T19:30:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-6YqNoKFO4uJK5W0",
+      "hash_key": "ai collective connect madrid barcelona w_2026-11-18T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Ship Happens 🚀 Turn Your Idea Into an AI Business in 4 Weeks: Launch & Week 1 (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-ny-11-18\n\nHosted by The AI Collective & Kirsten Co",
+      "url": "https://luma.com/aic-ny-11-18",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-ny-11-18",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-ef1ewezdW777hbC",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-19T00:00:00+00:00",
+      "dtend": "2026-11-19T01:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-ef1ewezdW777hbC",
+      "hash_key": "ship happens turn your idea into an ai b_2026-11-19T00:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Governing Together: Cultural Blind Spots in Global AI Governance (w/ The AI Collective) (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-20\n\nHosted by The AI Collective & AI Governance Corridor",
+      "url": "https://luma.com/aic-du-11-20",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-20",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-5zJGCtd3EyPo56t",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-20T15:00:00+00:00",
+      "dtend": "2026-11-20T16:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-5zJGCtd3EyPo56t",
+      "hash_key": "governing together cultural blind spots _2026-11-20T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Be Part of the Collective Transformation (w/ The AI Collective Nordics)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-sw-ws-series-3\n\nHosted by The AI Collective & Neelima Misra",
+      "url": "https://luma.com/aic-sw-ws-series-3",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-sw-ws-series-3",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-IEXavRs9KvsZTJ0",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-24T11:00:00+00:00",
+      "dtend": "2026-11-24T12:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-IEXavRs9KvsZTJ0",
+      "hash_key": "be part of the collective transformation_2026-11-24T10:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Governing Together: AI Governance in Pakistan: Policies, Progress and Global Relevance (w/ The AI Collective) (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-24\n\nHosted by The AI Collective & AI Governance Corridor",
+      "url": "https://luma.com/aic-du-11-24",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-24",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-JUcqkT7kGgvIS7Y",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-24T15:00:00+00:00",
+      "dtend": "2026-11-24T16:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-JUcqkT7kGgvIS7Y",
+      "hash_key": "governing together ai governance in paki_2026-11-24T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Marketing Agents: How AI Agents Are Taking On Marketing Work|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-sw-11-24\n\nHosted by The AI Collective & 4 others",
+      "url": "https://luma.com/aic-sw-11-24",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-sw-11-24",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-AugGgSt8JozkbRV",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-24T16:00:00+00:00",
+      "dtend": "2026-11-24T17:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-AugGgSt8JozkbRV",
+      "hash_key": "marketing agents how ai agents are takin_2026-11-24T16:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Together: Share Your Work, Find Your People (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-11-25\n\nHosted by The AI Collective",
+      "url": "https://luma.com/aic-du-11-25",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-11-25",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-XULaC5zGCiNGkWG",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-11-25T15:00:00+00:00",
+      "dtend": "2026-11-25T16:00:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-XULaC5zGCiNGkWG",
+      "hash_key": "building together share your work find y_2026-11-25T14:00:00+00:00"
     },
     {
       "title": "Sudo FCiencias|Vibe-a-thon exprés con IBM Bob|Online",
@@ -3802,7 +3515,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3811,6 +3524,359 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-1yoOERGPlBREeXH",
       "hash_key": "vibe a thon exprs con ibm bob_2026-11-28T16:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Governing Together: Building Human Capability in the Age of AI (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-12-1\n\nHosted by The AI Collective & AI Governance Corridor",
+      "url": "https://luma.com/aic-du-12-1",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-12-1",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-r9AbyNmq7o7yv7r",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-01T15:00:00+00:00",
+      "dtend": "2026-12-01T16:00:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-r9AbyNmq7o7yv7r",
+      "hash_key": "governing together building human capabi_2026-12-01T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Practical AI at Work: Stay on brand with AI Images|Online",
+      "description": "Get up-to-date information at: https://luma.com/l7lm0xx0\n\nHosted by Bill Raymond & 3 others",
+      "url": "https://luma.com/l7lm0xx0",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/l7lm0xx0",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-zDPHl0OT91DQ9NN",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-03T02:00:00+00:00",
+      "dtend": "2026-12-03T03:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-zDPHl0OT91DQ9NN",
+      "hash_key": "practical ai at work stay on brand with _2026-12-03T02:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building a Startup 101 (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-la-12-3\n\nHosted by The AI Collective & 3 others",
+      "url": "https://luma.com/aic-la-12-3",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-la-12-3",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-vq68NeVmLEQdg6R",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-03T13:00:00+00:00",
+      "dtend": "2026-12-03T14:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-vq68NeVmLEQdg6R",
+      "hash_key": "building a startup 101 w the ai collecti_2026-12-03T12:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-sw-ai-ready-2\n\nHosted by The AI Collective, Neelima Misra & Data & AI Stockholm",
+      "url": "https://luma.com/aic-sw-ai-ready-2",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-sw-ai-ready-2",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-pBKW8j8QhoYmrfT",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-04T09:00:00+00:00",
+      "dtend": "2026-12-04T10:00:00+00:00",
+      "tags": [
+        "ai",
+        "data"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-pBKW8j8QhoYmrfT",
+      "hash_key": "beyond ai readiness architecting the int_2026-12-04T08:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Lunch with a Side of AI (w/ AI Collective NZ)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-nz-12-1\n\nHosted by The AI Collective & Nadia Ellis",
+      "url": "https://luma.com/aic-nz-12-1",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-nz-12-1",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-vjP1GzbAMNW01HM",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-07T23:00:00+00:00",
+      "dtend": "2026-12-08T00:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-vjP1GzbAMNW01HM",
+      "hash_key": "lunch with a side of ai w ai collective _2026-12-07T22:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Building Together: Share Your Work, Find Your People (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-12-09\n\nHosted by The AI Collective",
+      "url": "https://luma.com/aic-du-12-09",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-12-09",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-datsoj3VXMxzG4t",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-09T15:00:00+00:00",
+      "dtend": "2026-12-09T16:00:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-datsoj3VXMxzG4t",
+      "hash_key": "building together share your work find y_2026-12-09T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Planning event (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-de-12-9\n\nHosted by The AI Collective & Claus Mackinney-Valentin",
+      "url": "https://luma.com/aic-de-12-9",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-de-12-9",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-ipe4CllaTt2woV7",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-09T19:00:00+00:00",
+      "dtend": "2026-12-09T20:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-ipe4CllaTt2woV7",
+      "hash_key": "planning event w the ai collective_2026-12-09T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|From AI Hype to Actual Impact (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-gl-12\n\nHosted by The AI Collective, Adelina Martiniuc & Adelina Martiniuc",
+      "url": "https://luma.com/aic-gl-12",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-gl-12",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-w5kL9z7mEreKiYc",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-10T19:00:00+00:00",
+      "dtend": "2026-12-10T20:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-w5kL9z7mEreKiYc",
+      "hash_key": "from ai hype to actual impact w the ai c_2026-12-10T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-kc-roundtable30\n\nHosted by The AI Collective & 4 others",
+      "url": "https://luma.com/aic-kc-roundtable30",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-kc-roundtable30",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-gTbeprq8kAXNmCx",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-14T18:00:00+00:00",
+      "dtend": "2026-12-14T19:00:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-gTbeprq8kAXNmCx",
+      "hash_key": "ai roundtable 30 what actually worked th_2026-12-14T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|AI and Audit: Prospects, Risks and What Comes Next|Online",
+      "description": "Get up-to-date information at: https://luma.com/aiaudit\n\nHosted by The AI Collective & 3 others",
+      "url": "https://luma.com/aiaudit",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aiaudit",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-4yxFFf4TJnKZMeD",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-17T15:00:00+00:00",
+      "dtend": "2026-12-17T17:30:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-4yxFFf4TJnKZMeD",
+      "hash_key": "ai and audit prospects risks and what co_2026-12-17T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Off Your Plate: Let AI Handle It (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-du-12-17\n\nHosted by The AI Collective & Thamanna",
+      "url": "https://luma.com/aic-du-12-17",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-du-12-17",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-nLCT22vOm7yNpIr",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-17T15:00:00+00:00",
+      "dtend": "2026-12-17T16:30:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-nLCT22vOm7yNpIr",
+      "hash_key": "off your plate let ai handle it w the ai_2026-12-17T14:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Build With Codex|Online",
+      "description": "Get up-to-date information at: https://luma.com/build-with-codex-by-nerds-room\n\nHosted by Shubhi Mathur & 3 others",
+      "url": "https://luma.com/build-with-codex-by-nerds-room",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/build-with-codex-by-nerds-room",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-3hFBDCh5xbG48oL",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2026-12-20T14:00:00+00:00",
+      "dtend": "2026-12-20T15:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-3hFBDCh5xbG48oL",
+      "hash_key": "build with codex_2026-12-20T14:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|Digital Tag #1: Tag, you're it (w/ The AI Collective)|Online",
@@ -4445,17 +4511,17 @@
       "hash_key": "networking 101 fundamentos de redes_no_date"
     },
     {
-      "title": "Founder Friends Mexico|Singapore: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/jba3nyqn\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/jba3nyqn",
+      "title": "Founder Friends Mexico|Seattle: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/8xwugnsb\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/8xwugnsb",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/jba3nyqn",
+          "url": "https://luma.com/8xwugnsb",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-Sj9muIZAl50PxWp",
+      "location": "https://luma.com/event/evt-IUNr9mkqIu8MRu9",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": null,
@@ -4470,8 +4536,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-Sj9muIZAl50PxWp",
-      "hash_key": "singapore claim your 30 day angel squad _no_date"
+      "address": "https://luma.com/event/evt-IUNr9mkqIu8MRu9",
+      "hash_key": "seattle claim your 30 day angel squad gu_no_date"
     },
     {
       "title": "Founder Friends Mexico|Boston: Claim your 30 day Angel Squad Guest Pass|Online",
@@ -4503,17 +4569,17 @@
       "hash_key": "boston claim your 30 day angel squad gue_no_date"
     },
     {
-      "title": "Founder Friends Mexico|Seattle: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/8xwugnsb\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/8xwugnsb",
+      "title": "Founder Friends Mexico|Singapore: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/jba3nyqn\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/jba3nyqn",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/8xwugnsb",
+          "url": "https://luma.com/jba3nyqn",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-IUNr9mkqIu8MRu9",
+      "location": "https://luma.com/event/evt-Sj9muIZAl50PxWp",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": null,
@@ -4528,21 +4594,21 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-IUNr9mkqIu8MRu9",
-      "hash_key": "seattle claim your 30 day angel squad gu_no_date"
+      "address": "https://luma.com/event/evt-Sj9muIZAl50PxWp",
+      "hash_key": "singapore claim your 30 day angel squad _no_date"
     },
     {
-      "title": "Founder Friends Mexico|Jakarta: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/sfubyqdf\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/sfubyqdf",
+      "title": "Founder Friends Mexico|Bentonville: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/7dbnny8t\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/7dbnny8t",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/sfubyqdf",
+          "url": "https://luma.com/7dbnny8t",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-j1aDDbfGqmRAIgQ",
+      "location": "https://luma.com/event/evt-wlqBonvCpwTIP13",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": null,
@@ -4557,37 +4623,8 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-j1aDDbfGqmRAIgQ",
-      "hash_key": "jakarta claim your 30 day angel squad gu_no_date"
-    },
-    {
-      "title": "Founder Friends Mexico|Tulsa: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/7nph0txt\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/7nph0txt",
-      "sources": [
-        {
-          "platform": "luma",
-          "url": "https://luma.com/7nph0txt",
-          "label": "Ver en Luma"
-        }
-      ],
-      "location": "https://luma.com/event/evt-YlybcBFhJGGiGBu",
-      "online": true,
-      "organizer": "Founder Friends Mexico",
-      "dtstart": null,
-      "dtend": null,
-      "tags": [
-        "ai"
-      ],
-      "source": "https://luma.com/FFMexico2026",
-      "country": "",
-      "country_code": "",
-      "state": "",
-      "state_code": "",
-      "city": "",
-      "city_code": "",
-      "address": "https://luma.com/event/evt-YlybcBFhJGGiGBu",
-      "hash_key": "tulsa claim your 30 day angel squad gues_no_date"
+      "address": "https://luma.com/event/evt-wlqBonvCpwTIP13",
+      "hash_key": "bentonville claim your 30 day angel squa_no_date"
     },
     {
       "title": "Founder Friends Mexico|San Francisco: Claim your 30 day Angel Squad Guest Pass|Online",
@@ -4619,17 +4656,17 @@
       "hash_key": "san francisco claim your 30 day angel sq_no_date"
     },
     {
-      "title": "Founder Friends Mexico|Bentonville: Claim your 30 day Angel Squad Guest Pass|Online",
-      "description": "Get up-to-date information at: https://luma.com/7dbnny8t\n\nHosted by Hustle Fund & Wael Jabir",
-      "url": "https://luma.com/7dbnny8t",
+      "title": "Founder Friends Mexico|Tulsa: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/7nph0txt\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/7nph0txt",
       "sources": [
         {
           "platform": "luma",
-          "url": "https://luma.com/7dbnny8t",
+          "url": "https://luma.com/7nph0txt",
           "label": "Ver en Luma"
         }
       ],
-      "location": "https://luma.com/event/evt-wlqBonvCpwTIP13",
+      "location": "https://luma.com/event/evt-YlybcBFhJGGiGBu",
       "online": true,
       "organizer": "Founder Friends Mexico",
       "dtstart": null,
@@ -4644,8 +4681,37 @@
       "state_code": "",
       "city": "",
       "city_code": "",
-      "address": "https://luma.com/event/evt-wlqBonvCpwTIP13",
-      "hash_key": "bentonville claim your 30 day angel squa_no_date"
+      "address": "https://luma.com/event/evt-YlybcBFhJGGiGBu",
+      "hash_key": "tulsa claim your 30 day angel squad gues_no_date"
+    },
+    {
+      "title": "Founder Friends Mexico|Jakarta: Claim your 30 day Angel Squad Guest Pass|Online",
+      "description": "Get up-to-date information at: https://luma.com/sfubyqdf\n\nHosted by Hustle Fund & Wael Jabir",
+      "url": "https://luma.com/sfubyqdf",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/sfubyqdf",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-j1aDDbfGqmRAIgQ",
+      "online": true,
+      "organizer": "Founder Friends Mexico",
+      "dtstart": null,
+      "dtend": null,
+      "tags": [
+        "ai"
+      ],
+      "source": "https://luma.com/FFMexico2026",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-j1aDDbfGqmRAIgQ",
+      "hash_key": "jakarta claim your 30 day angel squad gu_no_date"
     },
     {
       "title": "Founder Friends Mexico|Hustle Fund / Angel Squad: Claim your 30 day Guest Pass|Online",
@@ -4693,7 +4759,7 @@
       "dtstart": null,
       "dtend": null,
       "tags": [],
-      "source": "https://luma.com/e17fbtoo",
+      "source": "https://luma.com/sudo_fciencias_2026",
       "country": "",
       "country_code": "",
       "state": "",
