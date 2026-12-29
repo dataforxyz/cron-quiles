@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:14:39.070380+00:00",
-  "total_events": 173,
+  "generated_at": "2026-12-29T23:45:01.545701+00:00",
+  "total_events": 174,
   "city": "Online",
   "communities": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "name": "FinTech México",
-      "description": "Comunidad FinTech México. FinTech México Week, Fuckup Nights y eventos de la comunidad (Ciudad de México).",
+      "description": "Comunidad FinTech México. Eventos sobre fintech, sistemas transaccionales y escalamiento (Ciudad de México).",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/02t893pf",
+          "url": "https://luma.com/eofagheq",
           "label": "Luma"
         }
       ]
@@ -2616,7 +2616,7 @@
       "tags": [
         "security"
       ],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2643,7 +2643,7 @@
       "dtstart": "2026-05-15T00:00:00+00:00",
       "dtend": "2026-05-15T00:50:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2786,7 +2786,7 @@
       "dtstart": "2026-08-26T22:00:00+00:00",
       "dtend": "2026-08-26T23:00:00+00:00",
       "tags": [],
-      "source": "https://luma.com/02t893pf",
+      "source": "https://luma.com/eofagheq",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3080,7 +3080,7 @@
       "state_code": "",
       "city": "Ciudad López Mateos",
       "city_code": "ciudadlopezmateos",
-      "address": "Privada Estado De México, Ciudad López Mateos, Atizapán de Zaragoza, Estado de México, 52900, México",
+      "address": "Calle Estado de México, Ciudad López Mateos, Atizapán de Zaragoza, Estado de México, 52977, México",
       "hash_key": "foro de innovacin abierta_2026-10-29T14:00:00+00:00"
     },
     {
@@ -4383,6 +4383,36 @@
       "city_code": "",
       "address": "https://luma.com/event/evt-nDN0MdEmtrXUlCT",
       "hash_key": "beyond the product gtm and community in _2027-01-14T18:00:00+00:00"
+    },
+    {
+      "title": "Rust-AICollective|Build UAE ’27 (w/ The AI Collective)|Online",
+      "description": "Get up-to-date information at: https://luma.com/aic-ab-1-17\n\nHosted by The AI Collective & 8 others",
+      "url": "https://luma.com/aic-ab-1-17",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/aic-ab-1-17",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-s2c4Id8FOZ1Q4bN",
+      "online": true,
+      "organizer": "Rust-AICollective",
+      "dtstart": "2027-01-17T13:00:00+00:00",
+      "dtend": "2027-01-17T14:30:00+00:00",
+      "tags": [
+        "ai",
+        "frontend"
+      ],
+      "source": "https://luma.com/rust-ios-ai",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-s2c4Id8FOZ1Q4bN",
+      "hash_key": "build uae 27 w the ai collective_2027-01-17T12:00:00+00:00"
     },
     {
       "title": "Rust-AICollective|Build with GenCode: From Problem to Working Product|Online",
