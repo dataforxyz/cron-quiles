@@ -733,8 +733,8 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/qbdndnx7\n\nAd
  nHosted by Diana HR\, Maggie Love & SheFi México
 LOCATION:PÚBLICO Reforma\, Av. P.º de la Reforma 333\, Cuauhtémoc\, 065
  00 Ciudad de México\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Cuauhtémoc\, Condesa\,
-  Ciudad de México\, Cuauhtémoc\, Ciudad de México\, 06500\, México
+X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Cuauhtémoc\, Roma\, Ci
+ udad de México\, Cuauhtémoc\, Ciudad de México\, 06500\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -1794,7 +1794,7 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/7mivqqeo\n\nAd
  FinTech México & 4 others
 LOCATION:Dalia\, Monte Líbano 215\, Lomas de Chapultepec\, Miguel Hidalgo
  \, 11000 Ciudad de México\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Calle Monte Líbano\, Lomas de Chapultepec 6ª Secci
+X-CRONQUILES-ADDRESS:Calle Monte Líbano\, Lomas de Chapultepec 2ª Secci
  ón\, Lomas de Chapultepec\, Ciudad de México\, Miguel Hidalgo\, Ciudad d
  e México\, 11000\, México
 X-CRONQUILES-CITY:Ciudad de México
@@ -1877,8 +1877,8 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/31qel456\n\nAd
   by Nico Di Pace & 6 others
 LOCATION:Torre BBVA Bancomer\, Av. P.º de la Reforma 506\, Cuauhtémoc\, 
  06600 Juárez\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Juárez\, Roma\, Ciudad
-  de México\, Cuauhtémoc\, Ciudad de México\, 06600\, México
+X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Juárez\, Condesa\, Ciu
+ dad de México\, Cuauhtémoc\, Ciudad de México\, 06600\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -3201,8 +3201,8 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/mxtw-7f201039\
  co Tech Week & Bertin Leon
 LOCATION:Av Oceanía 188\, Romero Rubio\, Venustiano Carranza\, 15400 Ciud
  ad de México\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Avenida Oceanía\, Romero Rubio\, Revolución\, Ciuda
- d de México\, Venustiano Carranza\, Ciudad de México\, 15400\, México
+X-CRONQUILES-ADDRESS:Avenida Oceanía\, Romero Rubio\, Ciudad de México\,
+  Venustiano Carranza\, Ciudad de México\, 15400\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -4844,9 +4844,9 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/mxtw-tesla-per
  xico Tech Week & Tesla Mexico
 LOCATION:Anillo Perif. Blvd. Adolfo López Mateos 4690\, Insurgentes Cuicu
  ilco\, Coyoacán\, 04530 Ciudad de México\, CDMX
-X-CRONQUILES-ADDRESS:Colonia Ampliación Insurgentes Cuicuilco\, Colonia J
- ardines del Pedregal de San Ángel\, Ciudad de México\, Coyoacán\, Ciuda
- d Universitaria\, Ciudad de México\, 04530\, México
+X-CRONQUILES-ADDRESS:Fraccionamiento Insurgentes Cuicuilco\, Ciudad de Mé
+ xico\, Coyoacán\, Ciudad Universitaria\, Ciudad de México\, 04530\, Méx
+ ico
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
@@ -4882,7 +4882,7 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/mxtw-f43aeb1c\
  ek\, Gabriela Bracamontes & Dalia
 LOCATION:Dalia\, Monte Líbano 215\, Lomas de Chapultepec\, Miguel Hidalgo
  \, 11000 Ciudad de México\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Calle Monte Líbano\, Lomas de Chapultepec 6ª Secci
+X-CRONQUILES-ADDRESS:Calle Monte Líbano\, Lomas de Chapultepec 2ª Secci
  ón\, Lomas de Chapultepec\, Ciudad de México\, Miguel Hidalgo\, Ciudad d
  e México\, 11000\, México
 X-CRONQUILES-CITY:Ciudad de México
@@ -6852,6 +6852,16 @@ X-CRONQUILES-STATE:Ciudad de México
 X-CRONQUILES-STATE-CODE:MX-CMX
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rust-AICollective|Digital Tag #2: Tag\, you're it (w/ The AI Colle
+ ctive)|Online
+DTSTART:20270111T150000Z
+CATEGORIES:ai
+DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ab-1-11\n\
+ nHosted by The AI Collective & 4 others
+LOCATION:https://luma.com/event/evt-d5rnuuQJHXdtnCb
+X-CRONQUILES-ADDRESS:https://luma.com/event/evt-d5rnuuQJHXdtnCb
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:México City AI\, Machine Learning and Computer Vision Meetup|Jan 
  13 - Physical AI Meetup: General Purpose Robots|Online
 DTSTART:20270113T110000
@@ -7060,12 +7070,14 @@ LOCATION:https://luma.com/event/evt-nDN0MdEmtrXUlCT
 X-CRONQUILES-ADDRESS:https://luma.com/event/evt-nDN0MdEmtrXUlCT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Claude Community|Kolkata  -  Claude Build Day|Online
-DTSTART:20270116T043000Z
-CATEGORIES:frontend
-DESCRIPTION:Get up-to-date information at: https://luma.com/claude-xrjz
-LOCATION:https://luma.com/event/evt-KNZ2rp6bFALTeAb
-X-CRONQUILES-ADDRESS:https://luma.com/event/evt-KNZ2rp6bFALTeAb
+SUMMARY:Rust-AICollective|Build with GenCode: From Problem to Working Prod
+ uct|Online
+DTSTART:20270119T163000Z
+CATEGORIES:ai,data,frontend
+DESCRIPTION:Get up-to-date information at: https://luma.com/genspark-mgoh\
+ n\nHosted by Abhishek Kumar & The AI Collective
+LOCATION:https://luma.com/event/evt-Fc61KoEQ6Gvgjdb
+X-CRONQUILES-ADDRESS:https://luma.com/event/evt-Fc61KoEQ6Gvgjdb
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rust-AICollective|Sparks: Hybrid Filmmaking (w/ The AI Collective)
@@ -7861,8 +7873,8 @@ DESCRIPTION:Get up-to-date information at: https://luma.com/3rpalo5b\n\nAd
  nMexico\n\nHosted by Mobil3
 LOCATION:Av. P.º de la Reforma 333\, Cuauhtémoc\, 06500 Ciudad de Méxic
  o\, CDMX\, Mexico
-X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Cuauhtémoc\, Condesa\,
-  Ciudad de México\, Cuauhtémoc\, Ciudad de México\, 06500\, México
+X-CRONQUILES-ADDRESS:Avenida Paseo de la Reforma\, Cuauhtémoc\, Roma\, Ci
+ udad de México\, Cuauhtémoc\, Ciudad de México\, 06500\, México
 X-CRONQUILES-CITY:Ciudad de México
 X-CRONQUILES-CITY-CODE:cdmx
 X-CRONQUILES-COUNTRY:México
