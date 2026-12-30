@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:45:01.545701+00:00",
-  "total_events": 174,
+  "generated_at": "2026-12-30T06:17:22.522846+00:00",
+  "total_events": 175,
   "city": "Online",
   "communities": [
     {
@@ -32,11 +32,11 @@
     },
     {
       "name": "FinTech México",
-      "description": "Comunidad FinTech México. Eventos sobre fintech, sistemas transaccionales y escalamiento (Ciudad de México).",
+      "description": "Comunidad FinTech México. FinTech México Week, Fuckup Nights y eventos de la comunidad (Ciudad de México).",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/eofagheq",
+          "url": "https://luma.com/02t893pf",
           "label": "Luma"
         }
       ]
@@ -86,11 +86,11 @@
     },
     {
       "name": "Sudo FCiencias",
-      "description": "Sudo FCiencias es una comunidad estudiantil de la Facultad de Ciencias de la UNAM. En Sudo buscamos acercar el conocimiento tecnológico a todxs sin importar el nivel que tengas. No somos expertxs, somos Sudo.",
+      "description": "Sudo FCiencias (UNAM Facultad de Ciencias). Eventos sobre bases de datos, programación y tech (Ciudad de México).",
       "links": [
         {
           "platform": "luma",
-          "url": "https://luma.com/sudo_fciencias_2026",
+          "url": "https://luma.com/e17fbtoo",
           "label": "Luma"
         }
       ]
@@ -105,6 +105,11 @@
           "label": "Luma"
         }
       ]
+    },
+    {
+      "name": "Claude Community",
+      "description": "Eventos de la comunidad de Claude AI.",
+      "links": []
     },
     {
       "name": "Frutero Club",
@@ -1910,7 +1915,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2075,7 +2080,7 @@
         "devops",
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2616,7 +2621,7 @@
       "tags": [
         "security"
       ],
-      "source": "https://luma.com/eofagheq",
+      "source": "https://luma.com/02t893pf",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2643,7 +2648,7 @@
       "dtstart": "2026-05-15T00:00:00+00:00",
       "dtend": "2026-05-15T00:50:00+00:00",
       "tags": [],
-      "source": "https://luma.com/eofagheq",
+      "source": "https://luma.com/02t893pf",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2759,7 +2764,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2786,7 +2791,7 @@
       "dtstart": "2026-08-26T22:00:00+00:00",
       "dtend": "2026-08-26T23:00:00+00:00",
       "tags": [],
-      "source": "https://luma.com/eofagheq",
+      "source": "https://luma.com/02t893pf",
       "country": "",
       "country_code": "",
       "state": "",
@@ -2815,7 +2820,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3019,7 +3024,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -3743,7 +3748,7 @@
       "tags": [
         "frontend"
       ],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
@@ -4505,6 +4510,33 @@
       "hash_key": "make ai deliver w the ai collective_2027-01-20T14:00:00+00:00"
     },
     {
+      "title": "Claude Community|Madrid  -  Claude Workshop|Online",
+      "description": "Get up-to-date information at: https://luma.com/claude-jerl\n\nHosted by Geoffrey Rolin Jacquemyns",
+      "url": "https://luma.com/claude-jerl",
+      "sources": [
+        {
+          "platform": "luma",
+          "url": "https://luma.com/claude-jerl",
+          "label": "Ver en Luma"
+        }
+      ],
+      "location": "https://luma.com/event/evt-RmH3CQvNtUsT7AG",
+      "online": true,
+      "organizer": "Claude Community",
+      "dtstart": "2027-01-20T17:30:00+00:00",
+      "dtend": "2027-01-20T19:30:00+00:00",
+      "tags": [],
+      "source": "https://api2.luma.com/ics/get?entity=calendar&id=cal-TOpA5LAFfuDeFpu",
+      "country": "",
+      "country_code": "",
+      "state": "",
+      "state_code": "",
+      "city": "",
+      "city_code": "",
+      "address": "https://luma.com/event/evt-RmH3CQvNtUsT7AG",
+      "hash_key": "madrid claude workshop_2027-01-20T16:00:00+00:00"
+    },
+    {
       "title": "Kong Mexico City|Crossing the Divide: How Agents Authenticate Beyond the Enterprise|Online",
       "description": "Kong/MEXICO-CITY\nInside the enterprise, agent authentication is a problem you can manage. You own the identity provider, the tokens, and the policy. But agents need to perform tasks beyond your organizations’ borders - opening tickets in a partner’s system, querying a customer’s API, or handing off a task to another company’s agent. Now there are many identity providers, many definitions of trust, and a user whose identity has to survive the trip between them.\nAgents make this crossing harder than it was for traditional applications. They act on behalf of users, run unattended, chain calls across tools, and decide at runtime which systems to reach. The usual shortcuts: shared API keys, multiple service accounts - are neither secure nor scalable enough to be deployed reliably.\nUnfortunately, our industry is still catching up, and there is no one-size-fits all solution. Instead we have multiple solutions - OBO token exchange, ID-JAG, token vaulting, and emerging standards like identity chaining and transaction tokens. How do each of these work, what are the trade-offs, when are each a good fit, and how can we keep this complexity away from developers?\nIn this webinar we’ll walk through these different strategies giving practical grounded examples of each, including how and when to apply them.\n**What you’ll learn:**\n\n* Why agents break the trust assumptions that held for human users and traditional service-to-service traffic\n* How OBO, ID-JAG, identity chaining, and token vaulting work, and what each one assumes about the other side\n* How to pick the right pattern based on who controls the identity provider, the authorization server, and the target API\n* What an AI gateway does in each pattern, from token exchange to credential injection and refresh\n* How to carry user context, attenuate privileges, and keep an auditable delegation chain across organizational boundaries",
       "url": "https://www.meetup.com/kong-mexico-city/events/317835079/",
@@ -5138,7 +5170,7 @@
       "dtstart": null,
       "dtend": null,
       "tags": [],
-      "source": "https://luma.com/sudo_fciencias_2026",
+      "source": "https://luma.com/e17fbtoo",
       "country": "",
       "country_code": "",
       "state": "",
